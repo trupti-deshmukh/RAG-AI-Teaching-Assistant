@@ -1,0 +1,1777 @@
+{
+  "audio_file": "03_lambda_functions.mp3",
+  "full_text": " Hello everyone, welcome to the class. Today we are going to play the lambda function. So, let's see how we create function in the last class. What is the function of the function? How does it work? Let's see how the generator, generator, etc. How do we create the generator function? Let's see how the help of the EL keyword is. If we look at the function of the EL QE word, Today we will play a special function which we call the lambda function. Now let's see how the lambda function works. Again, this is not a new function. The function that is basically property is same here. But, this is the thing that we will find out. Okay, so let's see. My pass is a use case. Let's suppose that N is equals to 3. And P is equals to my pass. Now I have to write this here. Here, N to the power P. Okay, N to the power P is not written. Now I will tell you that a function that will be written in the data. And then you will see the power P in the power P. So, what will you do? You will see the depth test and test that is the function of the function. So, you can also write it in your own proper name. And then you will return it to TU. And then you will return it to TU. And then you will execute P here. And then you will have to test it here. And then you will have to pass it to your data. And then you will get the power P. Okay, so this way you have made a function. Now, if I have to write the function of the function, how will I do it? And how will we write it? Let's see it. Okay, so the lambda that is reserved is the system of the system. Okay, so here you can also get the input here and P. So, you can also get the input here. Okay, N and P are given the output. The output will be written here. And you can select it here. Similarly, you have to write it here. So, you can select it here. Now, this way you will get the function of this. So, it is the function of your lambda function. Now, how will we get it? How will we pass this data? So, let's see, here the function of the function is not written. Right? The function is not written. We have written the lambda keyword that is written here. So, we will analyze it here. So, we have analyzed it here. We analyzed it here. And the data input here. And then here I have the data outcome. I have the return. I have the return. Right? Okay, so if we store it, let's suppose 1. So, 1 is called 1. This is called the name of the entity. Okay, so, now, when you have to call this function, then what will you do? You will have 1 call. First, variable. Which is the stored function of the other one. The name of the variable is something that you want. Okay. So, I have called it 1. And if I pass the data again, then 3.2, then again, I will get the same output. Which I had met before. Now, this function is called this nature. We have one liner function and lambda function and anonymous function. And why? Because this function is not defined. Right? So, I have declared the function. And the operations that were written on it, then the return of the return was written. And my work was written. So, we have called it lambda function. Let's see how it is used. Okay? In a simplest possible way. If I have to add some function. Okay? I have to add some function. So, I will do what I will do. I will show you. And then I will pass the data again. I can say that it is called x, y here. And what will be the outcome? x plus y here. Okay? x plus y here. Why? Okay? As an outcome. So, I have made this function. One liner function. So, instead of writing this function into a multiple lines. I am just writing it in a single line. So, if I add it here. And if I pass it in the data. Four comma five. So, what will I do? This is what I will return. Again, I did not name this function. This function has been made. And I have made a variable. And I am doing this. And I am doing this in this variable. And I am doing this. And I can say that the function is connected to the object. I am here. I am doing this. It is very simple. And you can do this. Right? So, when you are taking a basic simple function. It is called lambda function. So, you can take a full-flesh function. It will not be done. Yes. When you are using your complex use. Right? And you can take a full-flesh function. We have already said that. You should do this. You should do this. You should do this. You should not do this. You should not do this. Again, if there is confusion here. You should take a function in the lambda function. So, again, just go in this particular way. Because both the work will be done. Okay? You should take a function. Or you should take a function. We have already said that. There is no differences at all. At the end of the day, you will be able to get a result. Okay. Let's go. Here we will see that. The Celsius 2. We should convert the height. The Celsius 2. Okay. Okay. The Celsius 2. We should convert the height. Let's take a function. So, the lambda function. We have called it. We have called it. And after that, we will do the Celsius as an input. And after that, my output will be. Now, what is the calculation? The Celsius 2. We should convert the height. 9 by 5. We can take it. In 2. Celsius plus 32. This is the same. If the Celsius 2. We should convert the height. So, what is the C? The C is the input. And, the height will be. Now, I will increase the temperature. Excuse me. So, the temperature is here. It has come. Okay. So, I will do the input here. So, what will the difference? The height will be. I will convert the height. So, the temperature will be increased. And after that, this formula will be lowered. I will increase the height. So this is a small example of your example, where you use lambda function and then you are basically here and you are taking out the outcome. You are driving. Okay. Now, let's see if we can use a different user's function in different different use cases. So what is the reason why we are taking a function, where we are finding a maximum of two numbers using lambda function. So we solve this function. Okay. So in the number of two numbers, the maximum of two is lambda function in the case of D. This is the idea, this is the objective. Okay. So here we have a function, we have finding under score max. Okay. Finding under score max, we have taken out the function, we have taken out lambda, we have input, let's suppose two numbers. Okay. And then we have output, then we have output, then what? Okay. Okay. If x is greater than y, okay. I have input here, then what? And then this output will be x other x y is big. If x y is big, then what should we do? What should we do? Otherwise, what should we do? Else, give me output as a y. So this is my first function, it is very simple, when we are giving 2 input. And then we are taking out the output, then what if x y is big? Otherwise, what should we do? Otherwise, I have gone away. So here I have got a condition. So, you can get a condition with lambda function, like in the condition of the function. You can get a condition with e-fails, alave and else, you can get a condition with you. That is here, then same type of condition, you can introduce it and then you will get out. Let's suppose I give input, then 34 and 23. So what is my answer? 34 as a maximum number, this is the number of b's, max, which is 34 and 22. So, 34 and 23, that b's is the maximum number, is equal to 34, my answer is equal to 0. So, let's suppose if you have got a string here, this string is equal to PW, it is the skills that you have got. Now, you can tell that a function is given to you, then you can get a lambda function, which is written on the length of string. Okay, then you can get a lambda function, which is written on the length of string, then you can get a lambda function. So, lambda means lambda, now the string goes away with this, and by that you can discard the length of string. Similarly, you can also discard its length, but here, I will show you the 보니까 different tree of a lambda and then you can see it. So, find underselection, length, and it is a variable name, then you can find it. You will also get the date of death. Okay, now, what Im going to show Is this app hosting this string, i think, let's see what this guy has got and now this is the term a lambda function. So, you can also use the Lambda function which is the same as the Lambda function. You can also use the Lambda function. So, this is a simple thing. And there is no other thing. In terms of, you know, writing a function and going forward, even in your Pandas valle class, even in your coming class, map, reduce and filter, there are also these Lambda functions. We will use them. So, obviously, this concept is important. But, okay. If someone has a lot of problems with the Lambda function, then it is a non-numbers function. This is a function without a name. Okay. This is a function without a name. You can make a function and you can make it in a variable. You can make it in a variable and you can call it a normal variable. So, if someone has a lot of problems, you can use full-fledged functions. You can also use it and you can also use it. And you can also use it to introduce it. Okay. So, with that, thank you so much for this class. And thank you so much. I will meet you in the next class. Thank you so much, guys.",
+  "chunks": [
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 0.0,
+      "end": 5.0,
+      "text": " Hello everyone, welcome to the class. Today we are going to play the lambda function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 5.0,
+      "end": 9.0,
+      "text": " So, let's see how we create function in the last class."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 9.0,
+      "end": 12.0,
+      "text": " What is the function of the function? How does it work?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 12.0,
+      "end": 17.0,
+      "text": " Let's see how the generator, generator, etc."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 17.0,
+      "end": 21.0,
+      "text": " How do we create the generator function?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 21.0,
+      "end": 23.0,
+      "text": " Let's see how the help of the EL keyword is."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 23.0,
+      "end": 25.0,
+      "text": " If we look at the function of the EL QE word,"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 25.0,
+      "end": 29.0,
+      "text": " Today we will play a special function which we call the lambda function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 30.0,
+      "end": 32.0,
+      "text": " Now let's see how the lambda function works."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 32.0,
+      "end": 34.0,
+      "text": " Again, this is not a new function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 34.0,
+      "end": 37.0,
+      "text": " The function that is basically property is same here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 37.0,
+      "end": 41.0,
+      "text": " But, this is the thing that we will find out."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 41.0,
+      "end": 43.0,
+      "text": " Okay, so let's see."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 43.0,
+      "end": 47.0,
+      "text": " My pass is a use case. Let's suppose that N is equals to 3."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 47.0,
+      "end": 49.0,
+      "text": " And P is equals to my pass."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 49.0,
+      "end": 51.0,
+      "text": " Now I have to write this here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 51.0,
+      "end": 53.0,
+      "text": " Here, N to the power P."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 53.0,
+      "end": 55.0,
+      "text": " Okay, N to the power P is not written."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 55.0,
+      "end": 59.0,
+      "text": " Now I will tell you that a function that will be written in the data."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 59.0,
+      "end": 62.0,
+      "text": " And then you will see the power P in the power P."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 62.0,
+      "end": 63.0,
+      "text": " So, what will you do?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 63.0,
+      "end": 66.0,
+      "text": " You will see the depth test and test that is the function of the function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 66.0,
+      "end": 69.0,
+      "text": " So, you can also write it in your own proper name."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 69.0,
+      "end": 72.0,
+      "text": " And then you will return it to TU."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 72.0,
+      "end": 74.0,
+      "text": " And then you will return it to TU."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 74.0,
+      "end": 77.0,
+      "text": " And then you will execute P here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 77.0,
+      "end": 79.0,
+      "text": " And then you will have to test it here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 79.0,
+      "end": 81.0,
+      "text": " And then you will have to pass it to your data."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 81.0,
+      "end": 84.0,
+      "text": " And then you will get the power P."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 84.0,
+      "end": 87.0,
+      "text": " Okay, so this way you have made a function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 87.0,
+      "end": 92.0,
+      "text": " Now, if I have to write the function of the function, how will I do it?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 92.0,
+      "end": 94.0,
+      "text": " And how will we write it?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 94.0,
+      "end": 96.0,
+      "text": " Let's see it."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 96.0,
+      "end": 101.0,
+      "text": " Okay, so the lambda that is reserved is the system of the system."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 101.0,
+      "end": 105.0,
+      "text": " Okay, so here you can also get the input here and P."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 105.0,
+      "end": 109.0,
+      "text": " So, you can also get the input here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 109.0,
+      "end": 112.0,
+      "text": " Okay, N and P are given the output."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 112.0,
+      "end": 114.0,
+      "text": " The output will be written here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 114.0,
+      "end": 116.0,
+      "text": " And you can select it here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 116.0,
+      "end": 118.0,
+      "text": " Similarly, you have to write it here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 118.0,
+      "end": 120.0,
+      "text": " So, you can select it here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 120.0,
+      "end": 122.0,
+      "text": " Now, this way you will get the function of this."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 122.0,
+      "end": 125.0,
+      "text": " So, it is the function of your lambda function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 125.0,
+      "end": 127.0,
+      "text": " Now, how will we get it?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 127.0,
+      "end": 129.0,
+      "text": " How will we pass this data?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 129.0,
+      "end": 132.0,
+      "text": " So, let's see, here the function of the function is not written."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 132.0,
+      "end": 133.0,
+      "text": " Right?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 133.0,
+      "end": 134.0,
+      "text": " The function is not written."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 134.0,
+      "end": 137.0,
+      "text": " We have written the lambda keyword that is written here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 137.0,
+      "end": 139.0,
+      "text": " So, we will analyze it here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 139.0,
+      "end": 141.0,
+      "text": " So, we have analyzed it here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 141.0,
+      "end": 142.0,
+      "text": " We analyzed it here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 142.0,
+      "end": 144.0,
+      "text": " And the data input here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 144.0,
+      "end": 146.0,
+      "text": " And then here I have the data outcome."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 146.0,
+      "end": 147.0,
+      "text": " I have the return."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 147.0,
+      "end": 148.0,
+      "text": " I have the return."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 148.0,
+      "end": 149.0,
+      "text": " Right?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 149.0,
+      "end": 152.0,
+      "text": " Okay, so if we store it, let's suppose 1."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 152.0,
+      "end": 154.0,
+      "text": " So, 1 is called 1."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 154.0,
+      "end": 156.0,
+      "text": " This is called the name of the entity."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 156.0,
+      "end": 159.0,
+      "text": " Okay, so, now, when you have to call this function,"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 159.0,
+      "end": 160.0,
+      "text": " then what will you do?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 160.0,
+      "end": 161.0,
+      "text": " You will have 1 call."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 161.0,
+      "end": 162.0,
+      "text": " First, variable."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 162.0,
+      "end": 164.0,
+      "text": " Which is the stored function of the other one."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 164.0,
+      "end": 167.0,
+      "text": " The name of the variable is something that you want."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 167.0,
+      "end": 168.0,
+      "text": " Okay."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 168.0,
+      "end": 170.0,
+      "text": " So, I have called it 1."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 170.0,
+      "end": 173.0,
+      "text": " And if I pass the data again,"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 173.0,
+      "end": 176.0,
+      "text": " then 3.2, then again, I will get the same output."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 176.0,
+      "end": 178.0,
+      "text": " Which I had met before."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 178.0,
+      "end": 180.0,
+      "text": " Now, this function is called this nature."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 180.0,
+      "end": 186.0,
+      "text": " We have one liner function and lambda function and anonymous function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 186.0,
+      "end": 187.0,
+      "text": " And why?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 187.0,
+      "end": 190.0,
+      "text": " Because this function is not defined."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 190.0,
+      "end": 191.0,
+      "text": " Right?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 191.0,
+      "end": 193.0,
+      "text": " So, I have declared the function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 193.0,
+      "end": 196.0,
+      "text": " And the operations that were written on it,"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 196.0,
+      "end": 197.0,
+      "text": " then the return of the return was written."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 197.0,
+      "end": 199.0,
+      "text": " And my work was written."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 199.0,
+      "end": 202.0,
+      "text": " So, we have called it lambda function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 202.0,
+      "end": 205.0,
+      "text": " Let's see how it is used."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 205.0,
+      "end": 206.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 206.0,
+      "end": 208.0,
+      "text": " In a simplest possible way."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 208.0,
+      "end": 210.0,
+      "text": " If I have to add some function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 210.0,
+      "end": 211.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 211.0,
+      "end": 212.0,
+      "text": " I have to add some function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 212.0,
+      "end": 213.0,
+      "text": " So, I will do what I will do."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 213.0,
+      "end": 214.0,
+      "text": " I will show you."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 214.0,
+      "end": 216.0,
+      "text": " And then I will pass the data again."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 216.0,
+      "end": 219.0,
+      "text": " I can say that it is called x, y here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 219.0,
+      "end": 221.0,
+      "text": " And what will be the outcome?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 221.0,
+      "end": 222.0,
+      "text": " x plus y here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 222.0,
+      "end": 223.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 223.0,
+      "end": 224.0,
+      "text": " x plus y here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 224.0,
+      "end": 225.0,
+      "text": " Why?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 225.0,
+      "end": 226.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 226.0,
+      "end": 227.0,
+      "text": " As an outcome."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 227.0,
+      "end": 229.0,
+      "text": " So, I have made this function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 229.0,
+      "end": 230.0,
+      "text": " One liner function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 230.0,
+      "end": 232.0,
+      "text": " So, instead of writing this function into a multiple lines."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 232.0,
+      "end": 235.0,
+      "text": " I am just writing it in a single line."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 235.0,
+      "end": 237.0,
+      "text": " So, if I add it here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 237.0,
+      "end": 239.0,
+      "text": " And if I pass it in the data."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 239.0,
+      "end": 240.0,
+      "text": " Four comma five."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 240.0,
+      "end": 241.0,
+      "text": " So, what will I do?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 241.0,
+      "end": 243.0,
+      "text": " This is what I will return."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 243.0,
+      "end": 246.0,
+      "text": " Again, I did not name this function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 246.0,
+      "end": 248.0,
+      "text": " This function has been made."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 248.0,
+      "end": 250.0,
+      "text": " And I have made a variable."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 250.0,
+      "end": 251.0,
+      "text": " And I am doing this."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 251.0,
+      "end": 252.0,
+      "text": " And I am doing this in this variable."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 252.0,
+      "end": 253.0,
+      "text": " And I am doing this."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 253.0,
+      "end": 256.0,
+      "text": " And I can say that the function is connected to the object."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 256.0,
+      "end": 257.0,
+      "text": " I am here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 257.0,
+      "end": 258.0,
+      "text": " I am doing this."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 258.0,
+      "end": 259.0,
+      "text": " It is very simple."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 259.0,
+      "end": 261.0,
+      "text": " And you can do this."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 261.0,
+      "end": 262.0,
+      "text": " Right?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 262.0,
+      "end": 264.0,
+      "text": " So, when you are taking a basic simple function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 264.0,
+      "end": 265.0,
+      "text": " It is called lambda function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 265.0,
+      "end": 267.0,
+      "text": " So, you can take a full-flesh function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 267.0,
+      "end": 269.0,
+      "text": " It will not be done."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 269.0,
+      "end": 270.0,
+      "text": " Yes."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 270.0,
+      "end": 273.0,
+      "text": " When you are using your complex use."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 273.0,
+      "end": 274.0,
+      "text": " Right?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 274.0,
+      "end": 276.0,
+      "text": " And you can take a full-flesh function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 276.0,
+      "end": 277.0,
+      "text": " We have already said that."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 277.0,
+      "end": 278.0,
+      "text": " You should do this."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 278.0,
+      "end": 279.0,
+      "text": " You should do this."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 279.0,
+      "end": 280.0,
+      "text": " You should do this."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 280.0,
+      "end": 281.0,
+      "text": " You should not do this."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 281.0,
+      "end": 282.0,
+      "text": " You should not do this."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 282.0,
+      "end": 284.0,
+      "text": " Again, if there is confusion here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 284.0,
+      "end": 286.0,
+      "text": " You should take a function in the lambda function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 286.0,
+      "end": 287.0,
+      "text": " So, again, just go in this particular way."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 287.0,
+      "end": 289.0,
+      "text": " Because both the work will be done."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 289.0,
+      "end": 290.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 290.0,
+      "end": 291.0,
+      "text": " You should take a function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 291.0,
+      "end": 292.0,
+      "text": " Or you should take a function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 292.0,
+      "end": 293.0,
+      "text": " We have already said that."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 293.0,
+      "end": 295.0,
+      "text": " There is no differences at all."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 295.0,
+      "end": 298.0,
+      "text": " At the end of the day, you will be able to get a result."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 298.0,
+      "end": 299.0,
+      "text": " Okay."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 299.0,
+      "end": 300.0,
+      "text": " Let's go."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 300.0,
+      "end": 301.0,
+      "text": " Here we will see that."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 301.0,
+      "end": 302.0,
+      "text": " The Celsius 2."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 302.0,
+      "end": 303.0,
+      "text": " We should convert the height."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 303.0,
+      "end": 304.0,
+      "text": " The Celsius 2."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 304.0,
+      "end": 305.0,
+      "text": " Okay."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 305.0,
+      "end": 306.0,
+      "text": " Okay."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 306.0,
+      "end": 307.0,
+      "text": " The Celsius 2."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 307.0,
+      "end": 308.0,
+      "text": " We should convert the height."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 308.0,
+      "end": 309.0,
+      "text": " Let's take a function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 309.0,
+      "end": 311.0,
+      "text": " So, the lambda function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 311.0,
+      "end": 312.0,
+      "text": " We have called it."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 312.0,
+      "end": 313.0,
+      "text": " We have called it."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 313.0,
+      "end": 315.0,
+      "text": " And after that, we will do the Celsius as an input."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 315.0,
+      "end": 317.0,
+      "text": " And after that, my output will be."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 317.0,
+      "end": 319.0,
+      "text": " Now, what is the calculation?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 319.0,
+      "end": 320.0,
+      "text": " The Celsius 2."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 320.0,
+      "end": 321.0,
+      "text": " We should convert the height."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 321.0,
+      "end": 323.0,
+      "text": " 9 by 5."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 323.0,
+      "end": 324.0,
+      "text": " We can take it."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 324.0,
+      "end": 325.0,
+      "text": " In 2."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 325.0,
+      "end": 327.0,
+      "text": " Celsius plus 32."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 327.0,
+      "end": 328.0,
+      "text": " This is the same."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 328.0,
+      "end": 329.0,
+      "text": " If the Celsius 2."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 329.0,
+      "end": 330.0,
+      "text": " We should convert the height."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 330.0,
+      "end": 332.0,
+      "text": " So, what is the C?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 332.0,
+      "end": 333.0,
+      "text": " The C is the input."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 334.0,
+      "end": 336.0,
+      "text": " And, the height will be."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 336.0,
+      "end": 338.0,
+      "text": " Now, I will increase the temperature."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 342.0,
+      "end": 343.0,
+      "text": " Excuse me."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 343.0,
+      "end": 345.0,
+      "text": " So, the temperature is here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 345.0,
+      "end": 346.0,
+      "text": " It has come."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 346.0,
+      "end": 347.0,
+      "text": " Okay."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 347.0,
+      "end": 349.0,
+      "text": " So, I will do the input here."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 349.0,
+      "end": 351.0,
+      "text": " So, what will the difference?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 351.0,
+      "end": 352.0,
+      "text": " The height will be."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 352.0,
+      "end": 353.0,
+      "text": " I will convert the height."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 353.0,
+      "end": 355.0,
+      "text": " So, the temperature will be increased."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 355.0,
+      "end": 358.0,
+      "text": " And after that, this formula will be lowered."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 358.0,
+      "end": 360.0,
+      "text": " I will increase the height."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 360.0,
+      "end": 370.0,
+      "text": " So this is a small example of your example, where you use lambda function and then you are basically here and you are taking out the outcome."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 370.0,
+      "end": 372.0,
+      "text": " You are driving."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 372.0,
+      "end": 373.0,
+      "text": " Okay."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 373.0,
+      "end": 380.0,
+      "text": " Now, let's see if we can use a different user's function in different different use cases."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 380.0,
+      "end": 387.0,
+      "text": " So what is the reason why we are taking a function, where we are finding a maximum of two numbers using lambda function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 387.0,
+      "end": 389.0,
+      "text": " So we solve this function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 389.0,
+      "end": 390.0,
+      "text": " Okay."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 390.0,
+      "end": 394.0,
+      "text": " So in the number of two numbers, the maximum of two is lambda function in the case of D."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 394.0,
+      "end": 397.0,
+      "text": " This is the idea, this is the objective."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 397.0,
+      "end": 398.0,
+      "text": " Okay."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 398.0,
+      "end": 401.0,
+      "text": " So here we have a function, we have finding under score max."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 401.0,
+      "end": 402.0,
+      "text": " Okay."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 402.0,
+      "end": 410.0,
+      "text": " Finding under score max, we have taken out the function, we have taken out lambda, we have input, let's suppose two numbers."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 410.0,
+      "end": 411.0,
+      "text": " Okay."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 411.0,
+      "end": 415.0,
+      "text": " And then we have output, then we have output, then what?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 415.0,
+      "end": 416.0,
+      "text": " Okay."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 416.0,
+      "end": 417.0,
+      "text": " Okay."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 417.0,
+      "end": 420.0,
+      "text": " If x is greater than y, okay."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 420.0,
+      "end": 423.0,
+      "text": " I have input here, then what?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 423.0,
+      "end": 426.0,
+      "text": " And then this output will be x other x y is big."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 426.0,
+      "end": 429.0,
+      "text": " If x y is big, then what should we do?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 429.0,
+      "end": 430.0,
+      "text": " What should we do?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 430.0,
+      "end": 432.0,
+      "text": " Otherwise, what should we do?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 432.0,
+      "end": 434.0,
+      "text": " Else, give me output as a y."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 434.0,
+      "end": 439.0,
+      "text": " So this is my first function, it is very simple, when we are giving 2 input."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 439.0,
+      "end": 444.0,
+      "text": " And then we are taking out the output, then what if x y is big?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 444.0,
+      "end": 445.0,
+      "text": " Otherwise, what should we do?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 445.0,
+      "end": 446.0,
+      "text": " Otherwise, I have gone away."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 446.0,
+      "end": 448.0,
+      "text": " So here I have got a condition."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 448.0,
+      "end": 453.0,
+      "text": " So, you can get a condition with lambda function, like in the condition of the function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 453.0,
+      "end": 457.0,
+      "text": " You can get a condition with e-fails, alave and else, you can get a condition with you."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 457.0,
+      "end": 463.0,
+      "text": " That is here, then same type of condition, you can introduce it and then you will get out."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 463.0,
+      "end": 467.0,
+      "text": " Let's suppose I give input, then 34 and 23."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 467.0,
+      "end": 468.0,
+      "text": " So what is my answer?"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 468.0,
+      "end": 473.0,
+      "text": " 34 as a maximum number, this is the number of b's, max, which is 34 and 22."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 473.0,
+      "end": 479.0,
+      "text": " So, 34 and 23, that b's is the maximum number, is equal to 34, my answer is equal to 0."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 479.0,
+      "end": 486.0,
+      "text": " So, let's suppose if you have got a string here, this string is equal to PW, it is the skills that you have got."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 486.0,
+      "end": 493.0,
+      "text": " Now, you can tell that a function is given to you, then you can get a lambda function, which is written on the length of string."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 493.0,
+      "end": 502.0,
+      "text": " Okay, then you can get a lambda function, which is written on the length of string, then you can get a lambda function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 502.0,
+      "end": 508.0,
+      "text": " So, lambda means lambda, now the string goes away with this, and by that you can discard the length of string."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 508.0,
+      "end": 513.0,
+      "text": " Similarly, you can also discard its length, but here, I will show you the 보니까 different tree of a lambda and then you can see it."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 513.0,
+      "end": 519.0,
+      "text": " So, find underselection, length, and it is a variable name, then you can find it."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 519.0,
+      "end": 522.0,
+      "text": " You will also get the date of death."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 522.0,
+      "end": 531.0,
+      "text": " Okay, now, what Im going to show Is this app hosting this string, i think, let's see what this guy has got and now this is the term a lambda function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 531.0,
+      "end": 537.5,
+      "text": " So, you can also use the Lambda function which is the same as the Lambda function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 537.5,
+      "end": 539.0,
+      "text": " You can also use the Lambda function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 539.0,
+      "end": 541.0,
+      "text": " So, this is a simple thing."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 541.0,
+      "end": 542.0,
+      "text": " And there is no other thing."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 542.0,
+      "end": 546.0,
+      "text": " In terms of, you know, writing a function and going forward,"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 546.0,
+      "end": 549.0,
+      "text": " even in your Pandas valle class, even in your coming class,"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 549.0,
+      "end": 551.0,
+      "text": " map, reduce and filter,"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 551.0,
+      "end": 553.0,
+      "text": " there are also these Lambda functions."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 553.0,
+      "end": 555.0,
+      "text": " We will use them."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 555.0,
+      "end": 559.0,
+      "text": " So, obviously, this concept is important."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 559.0,
+      "end": 560.0,
+      "text": " But, okay."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 560.0,
+      "end": 564.0,
+      "text": " If someone has a lot of problems with the Lambda function,"
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 564.0,
+      "end": 566.0,
+      "text": " then it is a non-numbers function."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 566.0,
+      "end": 568.0,
+      "text": " This is a function without a name."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 568.0,
+      "end": 570.0,
+      "text": " Okay. This is a function without a name."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 570.0,
+      "end": 572.0,
+      "text": " You can make a function and you can make it in a variable."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 572.0,
+      "end": 575.0,
+      "text": " You can make it in a variable and you can call it a normal variable."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 575.0,
+      "end": 579.0,
+      "text": " So, if someone has a lot of problems, you can use full-fledged functions."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 579.0,
+      "end": 581.0,
+      "text": " You can also use it and you can also use it."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 581.0,
+      "end": 583.0,
+      "text": " And you can also use it to introduce it."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 583.0,
+      "end": 584.0,
+      "text": " Okay."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 584.0,
+      "end": 586.0,
+      "text": " So, with that, thank you so much for this class."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 586.0,
+      "end": 588.0,
+      "text": " And thank you so much."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 588.0,
+      "end": 591.0,
+      "text": " I will meet you in the next class."
+    },
+    {
+      "number": "03",
+      "title": "lambda",
+      "start": 591.0,
+      "end": 592.0,
+      "text": " Thank you so much, guys."
+    }
+  ]
+}

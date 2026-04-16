@@ -1,0 +1,45 @@
+# Database - contains real user data, never push
+database.db
+database.db.backup
+*.db.*.backup
+
+# Embeddings - large binary file, regenerate locally
+embeddings.joblib
+processed_embeddings.csv
+
+# Environment variables - contains secrets
+.env
+
+# Junk/temp files
+tempCodeRunnerFile.py
+prompt.txt
+response.txt
+output.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Logs
+logs/
+*.log
+
+# Media files - too large for GitHub
+audios/
+Videos/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,6355 @@
+{
+  "audio_file": "06_Map,_Reduce_&_Filter_Functions_-_coursedl.org.mp3",
+  "full_text": " Hello everyone, welcome to the class. Today we are going to show you the special type of function which is called map, reduce and filter function map is called mapping, filter, filter, and reduce and reduce. Now what is the meaning of this? Now how are you mapping? How are you filtering? How are you reducing? Let's see this particular session Let's see what is the meaning of this function and we are going to see the map, reduce and filter function. Let's see, let's see, what is the list available for? And here we have the list of two comma, four comma, five comma, six, and six, some data set available. So this is my personal list and this is the data set that is available for me. Now what are we going to do? And what are we going to do? What are we going to do? What is the idea? This is the data set available for me. This is the data set available for me. It's the same as the 7th and 7th. I have to do some operation. It's the same as the data set available for me. So let's see what is the data set available for me. I'll tell you that you can do a scan. So obviously, you can do a scan for your function. So if I go to the function and test this list, then what else will you do? For INL, and after that, you will create a blank list. You will create a blank list. Then you will call it, l1.append and then you will append it. I will scan. Then I will append it. And you will return it here. Basically, l1. Now this is the function you have done. Now, when you test this, you will get a test. Now, you have done a function. Now, when you call this test, then when l1.append. Then it automatically has been added. So, this automatically is added. Then you will get it. You will see it. In a natural way. Okay. This is the same as the data set. Because this operation is the same as the data set. Right? We are doing the data set. The data set is the same as the data set. It is the same as the data set. It is the same as the data set. It is the same as the data set. It is the same as the data set. And it is the same as the data set. So, this is the same as the data set. You will get a similar kind of operations. You have to perform it. Right? Okay. If we want to select this, then this is the link. How can we select it? Let's see. How can we select it? So, basically, your function is map function. Because in the Python, the other by default available. Map function. Now, what is the other function? If you look at the arguments, what is the map function? Two arguments. One argument is function. And the other argument is the three variables. Now, the first thing we know is that we have seen the previous class. Because what is the meaning of the variables? What is the meaning of the iterators? What is the meaning of the generator function? This is the thing we have already done. Okay? So, here, as you have mentioned, map function. We call map function. So, first of all, the function. Now, what is the map? Basically, what is the map? Because the function is input. Okay? The function is input. So, when we map this function, we will map every element. One by one, one by one, one by one, parallel. We will map it. Okay? For example, let's suppose that my pass is available. Now, this is the other. What is the meaning of the element? Let me clarify. Okay? I have to clarify. Okay? I have to clarify. So, if there is a thing where we map every element is available in this list. With the square function. Okay? Okay? Because if there is a square, then one by one, what will happen? One by one, I will call my result. Today, we will add an outcome. So, what I do? It is possible that you will map the function. It will be able to map it. You will get the iterators. Okay? Let's see. Here, we will not have the function. What will the function be? Okay? If the function is here, we will have the function. What can we do? So, we can use the external function. Here, we can use the physical function. You can use the lambda function. We have seen the last class in the last class. Okay? Okay? So, here, let's suppose that I am a function. I will use the square function. Okay? Which will be an input. X and out of the square. So, out of the square, what will be the output? So, out of the square, what will be the output? X and out of the square. This is the data. This is the function. This is my outer function. Now, what will happen? What will happen? What will happen? Why will we call this? Okay? Why will we call this? Just as a normal parameter. Map. And then, we will call this. List. Okay? Okay? And then, we will execute it. So, this is my object. Map. Now, if we wrap it up. Okay? If we wrap it up, we will wrap it up. Basically, from the left, you have got out. So, whatever you have written in line. And this is my whole symbol. So, we have got it. Okay? So, what will happen? Map. Map. Map. Okay? Map. Map. You have got one. Your function. Okay? The function that you call it. All the components. The element. The available. You have got the labels. So, all the elements that you call it. So, it gives you the function. So, what will I say? I want to say that the element. Okay? So, I will go to the function. Okay? So, I have got this function. So, you have got the function. This is the same. Then, you will map it. So, just... Just to understand. Because, whatever you have got here. Okay? This is the function. So, before we pass it up. Now, what will we do? The square. Then, we will pass it up. The three of us will pass it up. The three of us will be connected. So, again, this optimized way of writing. Of writing. Of code. When we are not in the same function. We are doing what we are doing. That in a simplest possible way. We are writing. Each and everything. Okay? Now, here you have got the external function. Okay? You have got the external function. Now, here you have got the function. So, we have got the external function. Or we can select it. Even with the help of lambda function. How can we select it? Let's see. Let's see. So, we will do the same thing. Okay? But we will do the same thing. So, we have got an input. And we will do the lambda function. And what will output then? And what will output? My pass. This is the square. Okay? And then, I have got the list. That is the same outcome. So, I have got an external function. So, you have got the, if you have got a lot of complex logic. There are external function, if two. Okay? When your simple logic is the same. So, I have got an external function. You can also select the lambda. You can also select the two or three. And you can also select the out-cumb. You can also do the out-cumb. you will get a lot of things. So, what I do is just as a map. You will get a map. And then, you will get a lot of things. Nothing else is happening. At any point of time, a lot of things are there. You have to take advantage of the logic. And you will get a lot of things. At any point of time, a lot of things are there. Okay, let's see. Let's see. My pass is here. List L1. Okay, this is the element available. 1, 2, 3, 4, 5. And list my pass L2. Now, this is the element available. My pass is 6, 7, 8, 9, 10. Let's suppose this is the problem. My pass is the element available. Okay. Now, what is the objective here? My objective is that, I will work L1 and L2 and L1. And I will get a plus 6. Okay, 7, 2, plus 7, 9, 8, plus 3, 11, 9, plus 4, 13, 10, plus 5, 15. So, this is the problem. I will get the outcome. Which is the list as an input. And then, index wise. Okay, I will get the index wise. I will get the addition here. So, this is my requirement. This is my list. Here is the list. Now, we will have the example. Let's see what we will do. So, here we will convert the list. I will get the answer. And then, the answer will be the answer. Now, the answer will be the answer. One will get the answer from the other. One will get the answer from the other. Because the final question should be the outcome. Okay, okay. No one will get the answer. So, here we will get the outcome. And the outcome is the one plus the y and the y. And here we will get the L1 and L2. Let's see what is the answer. Here we will get the answer. Now, here we will get the outcome. Right. Here we will get the answer from the other. Where we will get the 1 plus 6. This is the one plus 6 is equal to 7. 2 plus 7 is equal to 9. 3 plus 8 is equal to 11. 9 plus 4 is equal to 13. 5 plus 10 is equal to 15. So, this is the one that is left for the L2. And the L2 is passing. We mean, two variables are passing here. Like two variables are passing here. So, this will be the answer from here. This will be the y and the y. Right. This is the answer from here. This is the answer from here. Add it and the outcome from here. So, it is very easy to get the answer from here. You will get the outcome from here. With the help of map function. Okay. Now, you can get the example from the left. You can get the example from here. You can see the example from here. Let's suppose that I will show you the example. Okay. We will get the example from here. Add it and then make a function. Which is the input from here. It is the y and the y. Right. Now, what will we return after that? Return x plus y. So, what I have done is I have made an example from the left. Now, instead of calling lambda function here. Right. Instead of calling lambda function here. So, what I will do? I will try to call this external function. So, I have made this example from here. I have made this example from here. I will execute this. It will be the same outcome. So, you can also add lambda function here. Or you can add external function here. I have done the example from here. That the function is given to you. And that the example from here is given to you. You will get the outcome from here. That is why you do it. You will get the outcome from here. At any point of a time. It does not allow any problem. This is the result of your data. It is a very simple thing. Right. Very simple thing. This will be the result of the slip map. And you will get the outcome from here. Simple. Let's suppose that my pass is the string available. Okay. The string available is the post P w. The skills. Okay. Now, here I have done the objective. That is to work here. Here you can also convert this app to this app. Or a string. So, we can call the string and directly. But we can also do it in the map function. Okay. Now, what are we doing here? Okay. Here. So, basically, map and outcome. Look at the outcome. So, let's go. Here we have a experiment. Map and its method. Here we add lambda. Okay. Lambda is there. And what will lambda do? Lambda app. String. And then, the string dot. Let's do it here. String dot. Let's do it here. And then, what will the map do? Let's do this. Let's execute. Let's do this. So, this app. Okay. This is your final list. Okay. This is your final list. This is the character available. This character is my convert. In a upper case. Very simple. So, you can select the function of lambda function. All the string and the characters that are there. Let's split it. Let's split it. Let's convert it. Let's convert it. Then, let's finally list. Let's store it. Character by character. Character by character. Character by character. So, this is again another map function. That you are supposed to understand. Now, the next category of the function. Let's reduce it. Okay. So, I have finished. Let's see what is the reduce of the reduce. So, reduce is also your type function. Which is working on the whole of the tables. Let's see. But reduce by default available. You have to call it. Basically, in library. So, from function tool. You have to click here. Reduce. So, function tool that is package. That is the available. Basically, your reduce function. So, first, call it. If you have reduced, then you will not have. Now, here is the reduce. And let's suppose I have listed it. Okay. I have listed it. One comma two comma three comma four. Something like this. I have listed it. Now, I have told you that. Do a work. It is also the element. In the sub-heal function. I have seen summation. Okay. What is this? What is the sum I have seen? I have seen summation. The element available. It is the list. I mean, the reason is that it is the list. Let's reduce the number of the entity. So, obviously, this is the reduced. So, all the parameters we have to add. I have to add the final result. So, here you will have to call it. And reduce the number. So, the reduced signature is the same. Okay. What is the first function? And the second is the drabler. Okay. So, the function. You can have external function. If you are looking at the internal function, then you are looking at the lambda. If you are looking at the lambda function, then you are looking at the lambda. And then, the next one will be the x plus y. Entity entry and sorry. x comma y entry and you will return x plus y. And then, you will get the list. So, we will execute it. So, I have been there. Okay. Okay. As I have already entered here, x plus y is the one I have already read. So, this is the 18. Now, you will calculate this. You have to calculate that 2 plus 1, 3, 3 plus 3, 6, 6 plus 3, 9, 9 plus 4, 3 and 3 plus 5, 18. So, this is the final outcome. Now, how does the internal function work? Let's see the results. Okay. Because, the internal mechanism is very important. So, you are looking at the lambda function. And the x and y are looking at. Okay. And my pass is 1, 2, 3, 3, 4, 5. So, first of all, this is that, 1 will be x and 2 will be y. Okay. 1 will be x, 2 will be y. This is the two. You will get the 3. Okay. Then, what will be? 3 will be x and again, 3 will be y. You will get the 2. You will get the 3. Then, 6 will be x and then, 3 will be y. Now, you will get the new and voltage from 2. You will get the 3. Then, 9 will be y. Now, 9 will be x and then, 4 will be y. Now, you will get the new and 9 plus 4, you will get the 3. Now, the 3. Now, the 3. Then, 5 will be y. You will get the new and 0. You will get the 3. And then, 5 will be y. If you get the 3. You will get the 3. What is the final result? The result? Right. So, this is the result you are seeing. This result is the result of a complaint of human rights. reduce the number of elements 1 by 1 1 by 1 1 by 1 1 by 1 so with the help of this particular function and finally you can see the results of the first single result so this is the feature of our reduce and reduce this is the way to work then reduce the number of things and then you will get the x plus y x plus y is the y and the y of the input and the input is going on instead of writing x plus y then you can see the input of 2 what we will do here is to work on this and the y is not given here and the y is given here as you can see, you will get this and you will see at any point of a time you can reduce the number of things or you have to reduce the number of 2 parameters you have to reduce the number of 3 parameters what is the reason? because your list is like this you can use your list that is x plus y x plus y is the y plus z but you will get the value of the value for example, let's suppose I take the list I take the list I take the list 1 2 3 3 4 5 now 1 goes to x 2 goes to y 3 goes to my z now x plus y plus z so 6 goes to my z this goes to my y and this goes to my z now x plus y plus z now this goes to x this goes to y now z is my z z is my element now z is my element so how can I get this summation it is possible it is possible it is possible it is possible so if you can't get it then this is not possible so we never get it so we never get it so we never get it and y and z is 3 parameters but we never get it but we get it but not with 3 parameters if you say that if you get it but this is not true everything is with the same if you are not true then you are not supposed to do that and so this is the reduced function it is not going to even allow you at any point of a time now let's see this then let's see reduce so when you are passing parameter then we have to pass the 2 parameters which is the function of the function then we have to pass the 3 parameters not to be very very straight now here we have the first element here we have the blank list okay now we have to execute here so we have to reduce the empty retrieval with the no initial values if you have seen the one in the case then I have to see if the data is equal to 1 now you will say where is the x then this is a sub-final case and this is the value of the reduce okay so if you are entering 1 data then this is the value of the work but the number of arguments inside the function is 2 it should not be that much whenever you are writing reduce function it can never be that much okay okay let's see some more reduce function okay so I will leave here REDUC and after that in the other lambda and x comma y now in this summation we have to pass the multiplication there is no such thing you can also pass the multiplication then the multiplication of the entire list here it is very simple okay let's suppose that I have to pass this list now this list is which is the highest number of the numbers which is the maximum number okay here it is the one that is the whole list I have to pass the last final out comes if one and one number okay which is maximum if it is not the one then how will we do it then obviously this is the reduced case right then check the number of the numbers and the one number of the numbers okay so here here it is the one if I have to write it okay okay here it is the lambda function you can write it you can write it external function then x comma y here it is the output which is the output this is the x if x is greater then if x is greater then y okay else it will be your output and here you have passed the list you can execute it then this is the maximum that is the 5 now what is the what is the internal this function basically what is the okay then this was my now what is the internal what is happening nothing same thing which we have got one two three four five four four now what will happen one will be x and two will be y now this will be check x if x is greater if x is greater then y is equal okay so this will be the outcome so y then what will happen then what is the outcome this comparison two like this will be false so then one and two also the example then this will be x now this will be my y now this will be the comparison this is the x now x is greater than y then y then y then y then y then later then so so then what and it will be That was the correct now this this is the passing okay again so now So this is why? This is your X. Okay, this is the number of the companies that you have got. Result is 4. Now 4 and 5 will be compared to 4 is equal to X5 is equal to Y. So basically 5 is the 5. So this is the 5 outcome. So this is the internal reduce function. 1 by 1, 1 by 1. And finally we have got 1 as an outcome. So if you have a description of this, this is the details of this function. This is the function of this function. This is the right function. You will understand that this is the right function. So if you have already got reduced, then you will understand that the filter function is now function. What will you do? Okay, and you will get the outcome. So I understand that I am doing the same. I am doing the reduced. Okay, filter. So the name is equal to filter. So filter is equal to something. So let's see how the filter is equal to. Okay, so here I have got the list. Now I will tell you that even number of the numbers. Okay, this is the list. I have got number of numbers or number of divisions or 5. I have got number of divisions or 4. If I have got number of divisions or 4. If I have got number of divisions or 4. So obviously we can apply the filter. Because I have got a filter. I have to click filter. So we can also apply a simple function. Otherwise we can use filter function. Which is one liner function. So here you have got the list of the list of the list. So filter. You can also use external function. You can select lambda. Because the filter is defaulted by default. It is input function. Okay, function and none. And then it labels. So this signature is the way to reduce the values. That this is the first argument that will be function. You can select a function or external. You can select lambda. You can also change the number of the arguments. Okay, so here I think that I have got the list. Let's choose one. Here you have got the list of the list. Which is even number. Means number divisor by 2. If you divide the number from 2. So the remainder is zero. Okay, so what we will do here. We will do what we will do here. We will click here. So X and its fillings. X percent dial 2. Okay, two is equal to zero. Okay, equal to zero here. And then we will pass it here. Now, the condition of the job is that I have written. What did you write to it? This is the outcome. Right? So this will be all. This is true. No. This is true. Yes. No. This is true. Yes. So here, we will get the true. Okay. Here, we will get the true. What will we do here? Here, you will get the outcome. You will get the results. Here, we will get the results. You can not give the outcome. At any point of time. Now similarly, let's suppose that if I have written the order number. So this is the number. If I have written the order number. Okay. Okay. So what we will do here. Not equal to zero. Okay. Remember not equal to zero. What did I say here? Here, we have written the order number. The order number was equal to zero. I have passed. Okay. Here, we have reached the order number. Let's suppose that there are some more use. Let's suppose that there are some less list. And this is the order number. I have no negative number. There is some positive number. Okay. There is some negative number. There is some positive number. I have put you on the use. To use this, we have given you the negative number of negative numbers. Okay. Okay. We have given you the negative number. Okay. The negative number for that number is equal to zero. There is no negative number. You can keep the order number. Okay. I will put the order number and there are some more filter. You can put the order number here. We are looking at the lambda function. X means one input. And for all the input. We will check that if X is zero. So if I have to do the order number. This is all the text available. Sorry, the string available is my pass. PWSKIL is available. Okay, after that, I have passed it. KUMR is available. Okay, after that, I have passed it. Bangalore. After that, I have passed it. Let's suppose. Crash. Okay, this is all the text available. Now I want the string length. The string length of the string length is from the bottom. I have passed it. Okay, let's see. Okay, the string length is from the bottom. I have passed it. Okay, let's see. How will you pass it? Okay, let's see. Let's see. So, the filter is here. I have to filter it. Okay, filter. And in this condition, the color is also function. Okay, the lambda input is 1. And then you have to check the length. Okay, let's check the length. And then you have to check the length. And if the length is lesser than 6, then I have to open it. Okay. Okay, let's see. So, I have to open the Alt C. See, the length of the length is lesser than 6. Okay, let's see. Okay, let's see. Okay, let's see. I have got to get the Alt C. Very simple. So, when you have the collections and you have to check it. No, I have to filter it. So, you can apply it simply. So, filter function. And your work is done. The entire process will be done. Okay, so, you can reduce and filter it. You can practice it. You can go to the same place. So, you can try it. Okay, let's meet you in the next class. Till then, take care.",
+  "chunks": [
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 0.0,
+      "end": 2.0,
+      "text": " Hello everyone, welcome to the class."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 2.0,
+      "end": 6.0,
+      "text": " Today we are going to show you the special type of function"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 6.0,
+      "end": 10.0,
+      "text": " which is called map, reduce and filter function"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 10.0,
+      "end": 17.0,
+      "text": " map is called mapping, filter, filter, and reduce and reduce."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 17.0,
+      "end": 19.0,
+      "text": " Now what is the meaning of this?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 19.0,
+      "end": 23.0,
+      "text": " Now how are you mapping? How are you filtering?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 23.0,
+      "end": 25.0,
+      "text": " How are you reducing?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 25.0,
+      "end": 28.0,
+      "text": " Let's see this particular session"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 28.0,
+      "end": 32.0,
+      "text": " Let's see what is the meaning of this function"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 32.0,
+      "end": 34.0,
+      "text": " and we are going to see the map, reduce and filter function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 34.0,
+      "end": 37.0,
+      "text": " Let's see, let's see, what is the list available for?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 37.0,
+      "end": 41.0,
+      "text": " And here we have the list of two comma, four comma, five comma, six, and six,"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 41.0,
+      "end": 43.0,
+      "text": " some data set available."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 43.0,
+      "end": 48.0,
+      "text": " So this is my personal list and this is the data set that is available for me."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 48.0,
+      "end": 51.0,
+      "text": " Now what are we going to do?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 51.0,
+      "end": 52.0,
+      "text": " And what are we going to do?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 52.0,
+      "end": 53.0,
+      "text": " What are we going to do?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 53.0,
+      "end": 55.0,
+      "text": " What is the idea?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 55.0,
+      "end": 59.0,
+      "text": " This is the data set available for me."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 59.0,
+      "end": 61.0,
+      "text": " This is the data set available for me."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 61.0,
+      "end": 63.0,
+      "text": " It's the same as the 7th and 7th."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 63.0,
+      "end": 65.0,
+      "text": " I have to do some operation."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 65.0,
+      "end": 67.0,
+      "text": " It's the same as the data set available for me."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 67.0,
+      "end": 70.0,
+      "text": " So let's see what is the data set available for me."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 70.0,
+      "end": 73.0,
+      "text": " I'll tell you that you can do a scan."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 73.0,
+      "end": 77.0,
+      "text": " So obviously, you can do a scan for your function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 77.0,
+      "end": 82.0,
+      "text": " So if I go to the function and test this list,"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 82.0,
+      "end": 84.0,
+      "text": " then what else will you do?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 84.0,
+      "end": 90.0,
+      "text": " For INL, and after that, you will create a blank list."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 90.0,
+      "end": 92.0,
+      "text": " You will create a blank list."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 92.0,
+      "end": 96.0,
+      "text": " Then you will call it, l1.append and then you will append it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 96.0,
+      "end": 98.0,
+      "text": " I will scan."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 98.0,
+      "end": 100.0,
+      "text": " Then I will append it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 100.0,
+      "end": 102.0,
+      "text": " And you will return it here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 102.0,
+      "end": 103.0,
+      "text": " Basically, l1."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 103.0,
+      "end": 105.0,
+      "text": " Now this is the function you have done."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 105.0,
+      "end": 108.0,
+      "text": " Now, when you test this, you will get a test."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 108.0,
+      "end": 110.0,
+      "text": " Now, you have done a function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 110.0,
+      "end": 112.0,
+      "text": " Now, when you call this test,"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 112.0,
+      "end": 114.0,
+      "text": " then when l1.append."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 114.0,
+      "end": 116.0,
+      "text": " Then it automatically has been added."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 116.0,
+      "end": 118.0,
+      "text": " So, this automatically is added."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 118.0,
+      "end": 120.0,
+      "text": " Then you will get it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 120.0,
+      "end": 121.0,
+      "text": " You will see it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 121.0,
+      "end": 122.0,
+      "text": " In a natural way."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 122.0,
+      "end": 123.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 123.0,
+      "end": 126.0,
+      "text": " This is the same as the data set."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 126.0,
+      "end": 129.0,
+      "text": " Because this operation is the same as the data set."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 129.0,
+      "end": 130.0,
+      "text": " Right?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 130.0,
+      "end": 131.0,
+      "text": " We are doing the data set."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 131.0,
+      "end": 133.0,
+      "text": " The data set is the same as the data set."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 133.0,
+      "end": 134.0,
+      "text": " It is the same as the data set."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 134.0,
+      "end": 135.0,
+      "text": " It is the same as the data set."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 135.0,
+      "end": 136.0,
+      "text": " It is the same as the data set."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 136.0,
+      "end": 137.0,
+      "text": " It is the same as the data set."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 137.0,
+      "end": 139.0,
+      "text": " And it is the same as the data set."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 139.0,
+      "end": 140.0,
+      "text": " So, this is the same as the data set."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 140.0,
+      "end": 142.0,
+      "text": " You will get a similar kind of operations."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 142.0,
+      "end": 144.0,
+      "text": " You have to perform it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 144.0,
+      "end": 145.0,
+      "text": " Right?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 145.0,
+      "end": 146.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 146.0,
+      "end": 150.0,
+      "text": " If we want to select this, then this is the link."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 150.0,
+      "end": 151.0,
+      "text": " How can we select it?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 151.0,
+      "end": 152.0,
+      "text": " Let's see."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 152.0,
+      "end": 154.0,
+      "text": " How can we select it?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 154.0,
+      "end": 157.0,
+      "text": " So, basically, your function is map function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 157.0,
+      "end": 161.0,
+      "text": " Because in the Python, the other by default available."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 161.0,
+      "end": 162.0,
+      "text": " Map function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 162.0,
+      "end": 164.0,
+      "text": " Now, what is the other function?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 164.0,
+      "end": 167.0,
+      "text": " If you look at the arguments, what is the map function?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 167.0,
+      "end": 168.0,
+      "text": " Two arguments."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 168.0,
+      "end": 170.0,
+      "text": " One argument is function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 170.0,
+      "end": 173.0,
+      "text": " And the other argument is the three variables."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 173.0,
+      "end": 178.0,
+      "text": " Now, the first thing we know is that we have seen the previous class."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 178.0,
+      "end": 180.0,
+      "text": " Because what is the meaning of the variables?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 180.0,
+      "end": 181.0,
+      "text": " What is the meaning of the iterators?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 181.0,
+      "end": 183.0,
+      "text": " What is the meaning of the generator function?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 183.0,
+      "end": 185.0,
+      "text": " This is the thing we have already done."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 185.0,
+      "end": 186.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 186.0,
+      "end": 189.0,
+      "text": " So, here, as you have mentioned, map function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 189.0,
+      "end": 191.0,
+      "text": " We call map function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 191.0,
+      "end": 193.0,
+      "text": " So, first of all, the function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 193.0,
+      "end": 194.0,
+      "text": " Now, what is the map?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 194.0,
+      "end": 195.0,
+      "text": " Basically, what is the map?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 195.0,
+      "end": 197.0,
+      "text": " Because the function is input."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 197.0,
+      "end": 198.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 198.0,
+      "end": 200.0,
+      "text": " The function is input."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 200.0,
+      "end": 203.0,
+      "text": " So, when we map this function, we will map every element."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 203.0,
+      "end": 207.0,
+      "text": " One by one, one by one, one by one, parallel."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 207.0,
+      "end": 208.0,
+      "text": " We will map it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 208.0,
+      "end": 209.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 209.0,
+      "end": 211.0,
+      "text": " For example, let's suppose that my pass is available."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 211.0,
+      "end": 212.0,
+      "text": " Now, this is the other."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 212.0,
+      "end": 214.0,
+      "text": " What is the meaning of the element?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 214.0,
+      "end": 215.0,
+      "text": " Let me clarify."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 215.0,
+      "end": 216.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 216.0,
+      "end": 217.0,
+      "text": " I have to clarify."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 217.0,
+      "end": 218.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 218.0,
+      "end": 219.0,
+      "text": " I have to clarify."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 219.0,
+      "end": 222.0,
+      "text": " So, if there is a thing where we"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 222.0,
+      "end": 226.0,
+      "text": " map every element is available in this list."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 226.0,
+      "end": 228.0,
+      "text": " With the square function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 228.0,
+      "end": 229.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 229.0,
+      "end": 230.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 230.0,
+      "end": 231.0,
+      "text": " Because if there is a square, then one by one,"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 231.0,
+      "end": 232.0,
+      "text": " what will happen?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 232.0,
+      "end": 234.0,
+      "text": " One by one, I will call my result."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 234.0,
+      "end": 235.0,
+      "text": " Today, we will add an outcome."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 235.0,
+      "end": 236.0,
+      "text": " So, what I do?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 236.0,
+      "end": 238.0,
+      "text": " It is possible that you will map the function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 238.0,
+      "end": 239.0,
+      "text": " It will be able to map it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 239.0,
+      "end": 241.0,
+      "text": " You will get the iterators."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 241.0,
+      "end": 242.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 242.0,
+      "end": 243.0,
+      "text": " Let's see."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 243.0,
+      "end": 245.0,
+      "text": " Here, we will not have the function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 245.0,
+      "end": 247.0,
+      "text": " What will the function be?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 247.0,
+      "end": 248.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 248.0,
+      "end": 250.0,
+      "text": " If the function is here, we will have the function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 250.0,
+      "end": 251.0,
+      "text": " What can we do?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 251.0,
+      "end": 253.0,
+      "text": " So, we can use the external function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 253.0,
+      "end": 255.0,
+      "text": " Here, we can use the physical function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 255.0,
+      "end": 256.0,
+      "text": " You can use the lambda function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 256.0,
+      "end": 259.0,
+      "text": " We have seen the last class in the last class."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 259.0,
+      "end": 260.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 260.0,
+      "end": 261.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 261.0,
+      "end": 263.0,
+      "text": " So, here, let's suppose that I am a function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 263.0,
+      "end": 265.0,
+      "text": " I will use the square function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 265.0,
+      "end": 266.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 266.0,
+      "end": 267.0,
+      "text": " Which will be an input."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 267.0,
+      "end": 269.0,
+      "text": " X and out of the square."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 269.0,
+      "end": 270.0,
+      "text": " So, out of the square, what will be the output?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 270.0,
+      "end": 271.0,
+      "text": " So, out of the square, what will be the output?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 271.0,
+      "end": 272.0,
+      "text": " X and out of the square."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 272.0,
+      "end": 274.0,
+      "text": " This is the data."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 274.0,
+      "end": 275.0,
+      "text": " This is the function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 275.0,
+      "end": 276.0,
+      "text": " This is my outer function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 276.0,
+      "end": 278.0,
+      "text": " Now, what will happen?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 278.0,
+      "end": 279.0,
+      "text": " What will happen?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 279.0,
+      "end": 280.0,
+      "text": " What will happen?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 280.0,
+      "end": 281.0,
+      "text": " Why will we call this?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 281.0,
+      "end": 282.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 282.0,
+      "end": 283.0,
+      "text": " Why will we call this?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 283.0,
+      "end": 284.0,
+      "text": " Just as a normal parameter."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 284.0,
+      "end": 285.0,
+      "text": " Map."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 285.0,
+      "end": 287.0,
+      "text": " And then, we will call this."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 287.0,
+      "end": 288.0,
+      "text": " List."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 288.0,
+      "end": 289.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 289.0,
+      "end": 290.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 290.0,
+      "end": 291.0,
+      "text": " And then, we will execute it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 291.0,
+      "end": 293.0,
+      "text": " So, this is my object."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 293.0,
+      "end": 294.0,
+      "text": " Map."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 294.0,
+      "end": 295.0,
+      "text": " Now, if we wrap it up."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 295.0,
+      "end": 296.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 296.0,
+      "end": 298.0,
+      "text": " If we wrap it up, we will wrap it up."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 298.0,
+      "end": 301.0,
+      "text": " Basically, from the left, you have got out."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 301.0,
+      "end": 304.0,
+      "text": " So, whatever you have written in line."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 304.0,
+      "end": 306.0,
+      "text": " And this is my whole symbol."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 306.0,
+      "end": 308.0,
+      "text": " So, we have got it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 308.0,
+      "end": 309.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 309.0,
+      "end": 310.0,
+      "text": " So, what will happen?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 310.0,
+      "end": 311.0,
+      "text": " Map."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 311.0,
+      "end": 312.0,
+      "text": " Map."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 312.0,
+      "end": 313.0,
+      "text": " Map."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 313.0,
+      "end": 314.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 314.0,
+      "end": 315.0,
+      "text": " Map."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 315.0,
+      "end": 316.0,
+      "text": " Map."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 316.0,
+      "end": 317.0,
+      "text": " You have got one."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 317.0,
+      "end": 318.0,
+      "text": " Your function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 318.0,
+      "end": 319.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 319.0,
+      "end": 321.0,
+      "text": " The function that you call it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 321.0,
+      "end": 322.0,
+      "text": " All the components."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 322.0,
+      "end": 324.0,
+      "text": " The element."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 324.0,
+      "end": 325.0,
+      "text": " The available."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 325.0,
+      "end": 326.0,
+      "text": " You have got the labels."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 326.0,
+      "end": 329.0,
+      "text": " So, all the elements that you call it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 329.0,
+      "end": 332.0,
+      "text": " So, it gives you the function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 332.0,
+      "end": 333.0,
+      "text": " So, what will I say?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 333.0,
+      "end": 334.0,
+      "text": " I want to say that the element."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 334.0,
+      "end": 335.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 335.0,
+      "end": 337.0,
+      "text": " So, I will go to the function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 337.0,
+      "end": 338.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 338.0,
+      "end": 339.0,
+      "text": " So, I have got this function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 339.0,
+      "end": 341.0,
+      "text": " So, you have got the function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 341.0,
+      "end": 342.0,
+      "text": " This is the same."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 342.0,
+      "end": 343.0,
+      "text": " Then, you will map it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 343.0,
+      "end": 345.0,
+      "text": " So, just..."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 345.0,
+      "end": 346.0,
+      "text": " Just to understand."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 346.0,
+      "end": 348.0,
+      "text": " Because, whatever you have got here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 348.0,
+      "end": 349.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 349.0,
+      "end": 350.0,
+      "text": " This is the function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 350.0,
+      "end": 352.0,
+      "text": " So, before we pass it up."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 352.0,
+      "end": 354.0,
+      "text": " Now, what will we do?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 354.0,
+      "end": 355.0,
+      "text": " The square."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 355.0,
+      "end": 356.0,
+      "text": " Then, we will pass it up."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 356.0,
+      "end": 357.0,
+      "text": " The three of us will pass it up."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 357.0,
+      "end": 358.0,
+      "text": " The three of us will be connected."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 358.0,
+      "end": 360.0,
+      "text": " So, again, this optimized way of writing."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 360.0,
+      "end": 361.0,
+      "text": " Of writing."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 361.0,
+      "end": 362.0,
+      "text": " Of code."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 362.0,
+      "end": 363.0,
+      "text": " When we are not in the same function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 363.0,
+      "end": 364.0,
+      "text": " We are doing what we are doing."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 364.0,
+      "end": 366.0,
+      "text": " That in a simplest possible way."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 366.0,
+      "end": 367.0,
+      "text": " We are writing."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 367.0,
+      "end": 368.0,
+      "text": " Each and everything."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 368.0,
+      "end": 369.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 369.0,
+      "end": 371.0,
+      "text": " Now, here you have got the external function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 371.0,
+      "end": 372.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 372.0,
+      "end": 374.0,
+      "text": " You have got the external function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 374.0,
+      "end": 375.0,
+      "text": " Now, here you have got the function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 375.0,
+      "end": 377.0,
+      "text": " So, we have got the external function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 377.0,
+      "end": 378.0,
+      "text": " Or we can select it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 378.0,
+      "end": 380.0,
+      "text": " Even with the help of lambda function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 380.0,
+      "end": 381.0,
+      "text": " How can we select it?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 381.0,
+      "end": 382.0,
+      "text": " Let's see."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 382.0,
+      "end": 383.0,
+      "text": " Let's see."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 383.0,
+      "end": 385.0,
+      "text": " So, we will do the same thing."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 385.0,
+      "end": 386.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 386.0,
+      "end": 387.0,
+      "text": " But we will do the same thing."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 387.0,
+      "end": 388.0,
+      "text": " So, we have got an input."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 388.0,
+      "end": 389.0,
+      "text": " And we will do the lambda function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 389.0,
+      "end": 391.0,
+      "text": " And what will output then?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 391.0,
+      "end": 392.0,
+      "text": " And what will output?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 392.0,
+      "end": 393.0,
+      "text": " My pass."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 393.0,
+      "end": 394.0,
+      "text": " This is the square."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 394.0,
+      "end": 395.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 395.0,
+      "end": 397.0,
+      "text": " And then, I have got the list."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 397.0,
+      "end": 399.0,
+      "text": " That is the same outcome."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 399.0,
+      "end": 401.0,
+      "text": " So, I have got an external function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 401.0,
+      "end": 404.0,
+      "text": " So, you have got the, if you have got a lot of complex logic."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 404.0,
+      "end": 405.0,
+      "text": " There are external function, if two."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 405.0,
+      "end": 406.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 406.0,
+      "end": 408.0,
+      "text": " When your simple logic is the same."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 408.0,
+      "end": 410.0,
+      "text": " So, I have got an external function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 410.0,
+      "end": 412.0,
+      "text": " You can also select the lambda."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 412.0,
+      "end": 414.0,
+      "text": " You can also select the two or three."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 414.0,
+      "end": 416.0,
+      "text": " And you can also select the out-cumb."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 416.0,
+      "end": 417.0,
+      "text": " You can also do the out-cumb."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 417.0,
+      "end": 419.0,
+      "text": " you will get a lot of things."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 419.0,
+      "end": 422.0,
+      "text": " So, what I do is just as a map."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 422.0,
+      "end": 424.0,
+      "text": " You will get a map."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 424.0,
+      "end": 427.0,
+      "text": " And then, you will get a lot of things."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 427.0,
+      "end": 429.0,
+      "text": " Nothing else is happening."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 429.0,
+      "end": 432.0,
+      "text": " At any point of time,"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 432.0,
+      "end": 434.0,
+      "text": " a lot of things are there."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 434.0,
+      "end": 436.0,
+      "text": " You have to take advantage of the logic."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 436.0,
+      "end": 438.0,
+      "text": " And you will get a lot of things."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 438.0,
+      "end": 442.0,
+      "text": " At any point of time,"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 442.0,
+      "end": 445.0,
+      "text": " a lot of things are there."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 445.0,
+      "end": 446.0,
+      "text": " Okay, let's see."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 446.0,
+      "end": 447.0,
+      "text": " Let's see."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 447.0,
+      "end": 448.0,
+      "text": " My pass is here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 448.0,
+      "end": 449.0,
+      "text": " List L1."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 449.0,
+      "end": 451.0,
+      "text": " Okay, this is the element available."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 451.0,
+      "end": 453.0,
+      "text": " 1, 2, 3, 4, 5."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 453.0,
+      "end": 455.0,
+      "text": " And list my pass L2."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 455.0,
+      "end": 457.0,
+      "text": " Now, this is the element available."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 457.0,
+      "end": 460.0,
+      "text": " My pass is 6, 7, 8, 9, 10."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 460.0,
+      "end": 462.0,
+      "text": " Let's suppose this is the problem."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 462.0,
+      "end": 464.0,
+      "text": " My pass is the element available."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 464.0,
+      "end": 465.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 465.0,
+      "end": 467.0,
+      "text": " Now, what is the objective here?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 467.0,
+      "end": 469.0,
+      "text": " My objective is that,"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 469.0,
+      "end": 472.0,
+      "text": " I will work L1 and L2 and L1."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 472.0,
+      "end": 474.0,
+      "text": " And I will get a plus 6."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 474.0,
+      "end": 482.0,
+      "text": " Okay, 7, 2, plus 7, 9, 8, plus 3, 11, 9, plus 4, 13, 10, plus 5, 15."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 482.0,
+      "end": 484.0,
+      "text": " So, this is the problem."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 484.0,
+      "end": 485.0,
+      "text": " I will get the outcome."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 485.0,
+      "end": 488.0,
+      "text": " Which is the list as an input."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 488.0,
+      "end": 490.0,
+      "text": " And then, index wise."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 490.0,
+      "end": 491.0,
+      "text": " Okay, I will get the index wise."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 491.0,
+      "end": 493.0,
+      "text": " I will get the addition here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 493.0,
+      "end": 495.0,
+      "text": " So, this is my requirement."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 495.0,
+      "end": 496.0,
+      "text": " This is my list."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 496.0,
+      "end": 497.0,
+      "text": " Here is the list."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 497.0,
+      "end": 499.0,
+      "text": " Now, we will have the example."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 499.0,
+      "end": 501.0,
+      "text": " Let's see what we will do."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 501.0,
+      "end": 503.0,
+      "text": " So, here we will convert the list."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 503.0,
+      "end": 505.0,
+      "text": " I will get the answer."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 505.0,
+      "end": 508.0,
+      "text": " And then, the answer will be the answer."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 508.0,
+      "end": 510.0,
+      "text": " Now, the answer will be the answer."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 510.0,
+      "end": 512.0,
+      "text": " One will get the answer from the other."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 512.0,
+      "end": 513.0,
+      "text": " One will get the answer from the other."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 513.0,
+      "end": 515.0,
+      "text": " Because the final question should be the outcome."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 515.0,
+      "end": 516.0,
+      "text": " Okay, okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 516.0,
+      "end": 517.0,
+      "text": " No one will get the answer."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 517.0,
+      "end": 519.0,
+      "text": " So, here we will get the outcome."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 519.0,
+      "end": 522.0,
+      "text": " And the outcome is the one plus the y and the y."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 522.0,
+      "end": 526.0,
+      "text": " And here we will get the L1 and L2."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 526.0,
+      "end": 528.0,
+      "text": " Let's see what is the answer."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 528.0,
+      "end": 529.0,
+      "text": " Here we will get the answer."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 529.0,
+      "end": 532.0,
+      "text": " Now, here we will get the outcome."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 532.0,
+      "end": 533.0,
+      "text": " Right."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 533.0,
+      "end": 536.0,
+      "text": " Here we will get the answer from the other."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 536.0,
+      "end": 538.0,
+      "text": " Where we will get the 1 plus 6."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 538.0,
+      "end": 540.0,
+      "text": " This is the one plus 6 is equal to 7."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 540.0,
+      "end": 543.0,
+      "text": " 2 plus 7 is equal to 9."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 543.0,
+      "end": 547.0,
+      "text": " 3 plus 8 is equal to 11."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 547.0,
+      "end": 550.0,
+      "text": " 9 plus 4 is equal to 13."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 550.0,
+      "end": 553.0,
+      "text": " 5 plus 10 is equal to 15."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 554.0,
+      "end": 557.0,
+      "text": " So, this is the one that is left for the L2."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 557.0,
+      "end": 559.0,
+      "text": " And the L2 is passing."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 559.0,
+      "end": 562.0,
+      "text": " We mean, two variables are passing here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 562.0,
+      "end": 564.0,
+      "text": " Like two variables are passing here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 564.0,
+      "end": 566.0,
+      "text": " So, this will be the answer from here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 566.0,
+      "end": 568.0,
+      "text": " This will be the y and the y."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 568.0,
+      "end": 569.0,
+      "text": " Right."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 569.0,
+      "end": 570.0,
+      "text": " This is the answer from here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 570.0,
+      "end": 571.0,
+      "text": " This is the answer from here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 571.0,
+      "end": 573.0,
+      "text": " Add it and the outcome from here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 573.0,
+      "end": 576.0,
+      "text": " So, it is very easy to get the answer from here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 576.0,
+      "end": 578.0,
+      "text": " You will get the outcome from here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 578.0,
+      "end": 580.0,
+      "text": " With the help of map function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 580.0,
+      "end": 581.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 581.0,
+      "end": 584.0,
+      "text": " Now, you can get the example from the left."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 584.0,
+      "end": 585.0,
+      "text": " You can get the example from here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 585.0,
+      "end": 587.0,
+      "text": " You can see the example from here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 587.0,
+      "end": 588.0,
+      "text": " Let's suppose that I will show you the example."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 588.0,
+      "end": 589.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 589.0,
+      "end": 590.0,
+      "text": " We will get the example from here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 590.0,
+      "end": 592.0,
+      "text": " Add it and then make a function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 592.0,
+      "end": 594.0,
+      "text": " Which is the input from here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 594.0,
+      "end": 595.0,
+      "text": " It is the y and the y."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 595.0,
+      "end": 596.0,
+      "text": " Right."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 596.0,
+      "end": 598.0,
+      "text": " Now, what will we return after that?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 598.0,
+      "end": 600.0,
+      "text": " Return x plus y."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 600.0,
+      "end": 602.0,
+      "text": " So, what I have done is I have made an example from the left."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 602.0,
+      "end": 605.0,
+      "text": " Now, instead of calling lambda function here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 605.0,
+      "end": 606.0,
+      "text": " Right."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 606.0,
+      "end": 608.0,
+      "text": " Instead of calling lambda function here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 608.0,
+      "end": 609.0,
+      "text": " So, what I will do?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 609.0,
+      "end": 613.0,
+      "text": " I will try to call this external function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 613.0,
+      "end": 615.0,
+      "text": " So, I have made this example from here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 615.0,
+      "end": 616.0,
+      "text": " I have made this example from here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 616.0,
+      "end": 618.0,
+      "text": " I will execute this."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 618.0,
+      "end": 620.0,
+      "text": " It will be the same outcome."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 620.0,
+      "end": 622.0,
+      "text": " So, you can also add lambda function here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 622.0,
+      "end": 625.0,
+      "text": " Or you can add external function here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 625.0,
+      "end": 627.0,
+      "text": " I have done the example from here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 627.0,
+      "end": 629.0,
+      "text": " That the function is given to you."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 629.0,
+      "end": 632.0,
+      "text": " And that the example from here is given to you."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 632.0,
+      "end": 635.0,
+      "text": " You will get the outcome from here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 635.0,
+      "end": 636.0,
+      "text": " That is why you do it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 636.0,
+      "end": 637.0,
+      "text": " You will get the outcome from here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 637.0,
+      "end": 638.0,
+      "text": " At any point of a time."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 638.0,
+      "end": 640.0,
+      "text": " It does not allow any problem."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 640.0,
+      "end": 643.0,
+      "text": " This is the result of your data."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 643.0,
+      "end": 647.0,
+      "text": " It is a very simple thing."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 647.0,
+      "end": 648.0,
+      "text": " Right."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 648.0,
+      "end": 649.0,
+      "text": " Very simple thing."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 649.0,
+      "end": 651.0,
+      "text": " This will be the result of the slip map."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 651.0,
+      "end": 654.0,
+      "text": " And you will get the outcome from here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 654.0,
+      "end": 655.0,
+      "text": " Simple."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 655.0,
+      "end": 658.0,
+      "text": " Let's suppose that my pass is the string available."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 658.0,
+      "end": 659.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 659.0,
+      "end": 661.0,
+      "text": " The string available is the post P w."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 661.0,
+      "end": 662.0,
+      "text": " The skills."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 662.0,
+      "end": 664.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 664.0,
+      "end": 666.0,
+      "text": " Now, here I have done the objective."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 666.0,
+      "end": 668.0,
+      "text": " That is to work here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 668.0,
+      "end": 672.0,
+      "text": " Here you can also convert this app to this app."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 672.0,
+      "end": 673.0,
+      "text": " Or a string."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 673.0,
+      "end": 675.0,
+      "text": " So, we can call the string and directly."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 675.0,
+      "end": 678.0,
+      "text": " But we can also do it in the map function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 678.0,
+      "end": 679.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 679.0,
+      "end": 680.0,
+      "text": " Now, what are we doing here?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 680.0,
+      "end": 681.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 681.0,
+      "end": 682.0,
+      "text": " Here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 682.0,
+      "end": 685.0,
+      "text": " So, basically, map and outcome."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 685.0,
+      "end": 686.0,
+      "text": " Look at the outcome."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 686.0,
+      "end": 687.0,
+      "text": " So, let's go."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 687.0,
+      "end": 689.0,
+      "text": " Here we have a experiment."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 689.0,
+      "end": 691.0,
+      "text": " Map and its method."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 691.0,
+      "end": 693.0,
+      "text": " Here we add lambda."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 693.0,
+      "end": 694.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 694.0,
+      "end": 695.0,
+      "text": " Lambda is there."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 695.0,
+      "end": 696.0,
+      "text": " And what will lambda do?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 696.0,
+      "end": 697.0,
+      "text": " Lambda app."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 697.0,
+      "end": 698.0,
+      "text": " String."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 698.0,
+      "end": 700.0,
+      "text": " And then, the string dot."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 700.0,
+      "end": 702.0,
+      "text": " Let's do it here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 702.0,
+      "end": 704.0,
+      "text": " String dot."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 704.0,
+      "end": 705.0,
+      "text": " Let's do it here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 705.0,
+      "end": 707.0,
+      "text": " And then, what will the map do?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 707.0,
+      "end": 709.0,
+      "text": " Let's do this."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 709.0,
+      "end": 711.0,
+      "text": " Let's execute."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 711.0,
+      "end": 712.0,
+      "text": " Let's do this."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 712.0,
+      "end": 714.0,
+      "text": " So, this app."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 714.0,
+      "end": 715.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 715.0,
+      "end": 718.0,
+      "text": " This is your final list."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 718.0,
+      "end": 719.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 719.0,
+      "end": 721.0,
+      "text": " This is your final list."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 721.0,
+      "end": 723.0,
+      "text": " This is the character available."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 723.0,
+      "end": 725.0,
+      "text": " This character is my convert."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 725.0,
+      "end": 727.0,
+      "text": " In a upper case."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 727.0,
+      "end": 728.0,
+      "text": " Very simple."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 728.0,
+      "end": 730.0,
+      "text": " So, you can select the function of lambda function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 730.0,
+      "end": 733.0,
+      "text": " All the string and the characters that are there."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 733.0,
+      "end": 734.0,
+      "text": " Let's split it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 734.0,
+      "end": 735.0,
+      "text": " Let's split it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 735.0,
+      "end": 736.0,
+      "text": " Let's convert it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 736.0,
+      "end": 737.0,
+      "text": " Let's convert it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 737.0,
+      "end": 739.0,
+      "text": " Then, let's finally list."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 739.0,
+      "end": 740.0,
+      "text": " Let's store it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 740.0,
+      "end": 741.0,
+      "text": " Character by character."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 741.0,
+      "end": 742.0,
+      "text": " Character by character."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 742.0,
+      "end": 743.0,
+      "text": " Character by character."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 743.0,
+      "end": 745.0,
+      "text": " So, this is again another map function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 745.0,
+      "end": 747.0,
+      "text": " That you are supposed to understand."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 747.0,
+      "end": 749.0,
+      "text": " Now, the next category of the function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 749.0,
+      "end": 751.0,
+      "text": " Let's reduce it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 751.0,
+      "end": 752.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 752.0,
+      "end": 753.0,
+      "text": " So, I have finished."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 753.0,
+      "end": 756.0,
+      "text": " Let's see what is the reduce of the reduce."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 756.0,
+      "end": 759.0,
+      "text": " So, reduce is also your type function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 759.0,
+      "end": 762.0,
+      "text": " Which is working on the whole of the tables."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 762.0,
+      "end": 763.0,
+      "text": " Let's see."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 763.0,
+      "end": 765.0,
+      "text": " But reduce by default available."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 765.0,
+      "end": 767.0,
+      "text": " You have to call it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 767.0,
+      "end": 769.0,
+      "text": " Basically, in library."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 769.0,
+      "end": 771.0,
+      "text": " So, from function tool."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 771.0,
+      "end": 772.0,
+      "text": " You have to click here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 772.0,
+      "end": 773.0,
+      "text": " Reduce."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 773.0,
+      "end": 775.0,
+      "text": " So, function tool that is package."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 775.0,
+      "end": 776.0,
+      "text": " That is the available."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 776.0,
+      "end": 778.0,
+      "text": " Basically, your reduce function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 778.0,
+      "end": 780.0,
+      "text": " So, first, call it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 780.0,
+      "end": 783.0,
+      "text": " If you have reduced, then you will not have."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 783.0,
+      "end": 785.0,
+      "text": " Now, here is the reduce."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 785.0,
+      "end": 788.0,
+      "text": " And let's suppose I have listed it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 788.0,
+      "end": 789.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 789.0,
+      "end": 790.0,
+      "text": " I have listed it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 790.0,
+      "end": 791.0,
+      "text": " One comma two comma three comma four."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 791.0,
+      "end": 792.0,
+      "text": " Something like this."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 792.0,
+      "end": 793.0,
+      "text": " I have listed it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 793.0,
+      "end": 795.0,
+      "text": " Now, I have told you that."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 795.0,
+      "end": 796.0,
+      "text": " Do a work."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 796.0,
+      "end": 797.0,
+      "text": " It is also the element."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 797.0,
+      "end": 798.0,
+      "text": " In the sub-heal function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 798.0,
+      "end": 799.0,
+      "text": " I have seen summation."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 799.0,
+      "end": 800.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 800.0,
+      "end": 801.0,
+      "text": " What is this?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 801.0,
+      "end": 802.0,
+      "text": " What is the sum I have seen?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 802.0,
+      "end": 803.0,
+      "text": " I have seen summation."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 803.0,
+      "end": 805.0,
+      "text": " The element available."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 805.0,
+      "end": 806.0,
+      "text": " It is the list."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 807.0,
+      "end": 810.0,
+      "text": " I mean, the reason is that it is the list."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 810.0,
+      "end": 812.0,
+      "text": " Let's reduce the number of the entity."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 812.0,
+      "end": 814.0,
+      "text": " So, obviously, this is the reduced."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 814.0,
+      "end": 817.0,
+      "text": " So, all the parameters we have to add."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 817.0,
+      "end": 819.0,
+      "text": " I have to add the final result."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 819.0,
+      "end": 821.0,
+      "text": " So, here you will have to call it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 821.0,
+      "end": 823.0,
+      "text": " And reduce the number."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 823.0,
+      "end": 826.0,
+      "text": " So, the reduced signature is the same."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 826.0,
+      "end": 827.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 827.0,
+      "end": 829.0,
+      "text": " What is the first function?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 829.0,
+      "end": 831.0,
+      "text": " And the second is the drabler."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 831.0,
+      "end": 832.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 832.0,
+      "end": 833.0,
+      "text": " So, the function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 833.0,
+      "end": 834.0,
+      "text": " You can have external function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 834.0,
+      "end": 836.0,
+      "text": " If you are looking at the internal function,"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 836.0,
+      "end": 838.0,
+      "text": " then you are looking at the lambda."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 838.0,
+      "end": 840.0,
+      "text": " If you are looking at the lambda function, then you are looking at the lambda."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 840.0,
+      "end": 843.0,
+      "text": " And then, the next one will be the x plus y."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 843.0,
+      "end": 846.0,
+      "text": " Entity entry and sorry."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 846.0,
+      "end": 851.0,
+      "text": " x comma y entry and you will return x plus y."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 851.0,
+      "end": 855.0,
+      "text": " And then, you will get the list."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 855.0,
+      "end": 856.0,
+      "text": " So, we will execute it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 856.0,
+      "end": 858.0,
+      "text": " So, I have been there."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 858.0,
+      "end": 859.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 859.0,
+      "end": 860.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 860.0,
+      "end": 862.0,
+      "text": " As I have already entered here,"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 862.0,
+      "end": 864.0,
+      "text": " x plus y is the one I have already read."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 864.0,
+      "end": 865.0,
+      "text": " So, this is the 18."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 865.0,
+      "end": 867.0,
+      "text": " Now, you will calculate this."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 867.0,
+      "end": 874.0,
+      "text": " You have to calculate that 2 plus 1, 3, 3 plus 3, 6, 6 plus 3, 9, 9 plus 4, 3 and 3 plus 5, 18."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 874.0,
+      "end": 877.0,
+      "text": " So, this is the final outcome."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 877.0,
+      "end": 879.0,
+      "text": " Now, how does the internal function work?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 879.0,
+      "end": 882.0,
+      "text": " Let's see the results."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 882.0,
+      "end": 883.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 883.0,
+      "end": 886.0,
+      "text": " Because, the internal mechanism is very important."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 886.0,
+      "end": 888.0,
+      "text": " So, you are looking at the lambda function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 888.0,
+      "end": 889.0,
+      "text": " And the x and y are looking at."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 889.0,
+      "end": 890.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 890.0,
+      "end": 896.0,
+      "text": " And my pass is 1, 2, 3, 3, 4, 5."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 896.0,
+      "end": 901.0,
+      "text": " So, first of all, this is that, 1 will be x and 2 will be y."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 901.0,
+      "end": 902.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 902.0,
+      "end": 904.0,
+      "text": " 1 will be x, 2 will be y."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 904.0,
+      "end": 905.0,
+      "text": " This is the two."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 905.0,
+      "end": 907.0,
+      "text": " You will get the 3."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 907.0,
+      "end": 908.0,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 908.0,
+      "end": 909.0,
+      "text": " Then, what will be?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 909.0,
+      "end": 912.0,
+      "text": " 3 will be x and again, 3 will be y."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 912.0,
+      "end": 913.0,
+      "text": " You will get the 2."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 913.0,
+      "end": 914.0,
+      "text": " You will get the 3."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 914.0,
+      "end": 919.0,
+      "text": " Then, 6 will be x and then, 3 will be y."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 920.0,
+      "end": 922.0,
+      "text": " Now, you will get the new and voltage from 2."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 922.0,
+      "end": 923.0,
+      "text": " You will get the 3."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 923.0,
+      "end": 924.0,
+      "text": " Then, 9 will be y."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 924.0,
+      "end": 928.0,
+      "text": " Now, 9 will be x and then, 4 will be y."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 928.0,
+      "end": 931.0,
+      "text": " Now, you will get the new and 9 plus 4, you will get the 3."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 931.0,
+      "end": 932.0,
+      "text": " Now, the 3."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 932.0,
+      "end": 933.0,
+      "text": " Now, the 3."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 933.0,
+      "end": 935.0,
+      "text": " Then, 5 will be y."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 935.0,
+      "end": 936.0,
+      "text": " You will get the new and 0."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 936.0,
+      "end": 937.0,
+      "text": " You will get the 3."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 937.0,
+      "end": 939.0,
+      "text": " And then, 5 will be y."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 939.0,
+      "end": 940.0,
+      "text": " If you get the 3."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 940.0,
+      "end": 941.0,
+      "text": " You will get the 3."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 941.0,
+      "end": 942.0,
+      "text": " What is the final result?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 942.0,
+      "end": 943.0,
+      "text": " The result?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 943.0,
+      "end": 944.0,
+      "text": " Right."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 944.0,
+      "end": 946.0,
+      "text": " So, this is the result you are seeing."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 946.0,
+      "end": 948.0,
+      "text": " This result is the result of a complaint of human rights."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 948.0,
+      "end": 952.0,
+      "text": " reduce the number of elements"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 952.0,
+      "end": 955.0,
+      "text": " 1 by 1 1 by 1 1 by 1"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 955.0,
+      "end": 956.0,
+      "text": " 1 by 1"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 956.0,
+      "end": 958.0,
+      "text": " so with the help of this particular function"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 958.0,
+      "end": 961.0,
+      "text": " and finally you can see the results of the first single result"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 961.0,
+      "end": 965.0,
+      "text": " so this is the feature of our reduce and reduce"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 965.0,
+      "end": 967.0,
+      "text": " this is the way to work"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 967.0,
+      "end": 969.0,
+      "text": " then reduce the number of things"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 969.0,
+      "end": 972.0,
+      "text": " and then you will get the x plus y"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 972.0,
+      "end": 976.0,
+      "text": " x plus y is the y and the y of the input"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 976.0,
+      "end": 978.0,
+      "text": " and the input is going on"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 978.0,
+      "end": 981.0,
+      "text": " instead of writing x plus y"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 981.0,
+      "end": 984.0,
+      "text": " then you can see the input of 2"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 984.0,
+      "end": 987.0,
+      "text": " what we will do here is to work on this"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 987.0,
+      "end": 991.0,
+      "text": " and the y is not given here"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 991.0,
+      "end": 994.0,
+      "text": " and the y is given here"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 994.0,
+      "end": 997.0,
+      "text": " as you can see, you will get this"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 997.0,
+      "end": 1000.0,
+      "text": " and you will see"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1000.0,
+      "end": 1002.0,
+      "text": " at any point of a time"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1002.0,
+      "end": 1006.0,
+      "text": " you can reduce the number of things"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1006.0,
+      "end": 1009.0,
+      "text": " or you have to reduce the number of 2 parameters"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1009.0,
+      "end": 1011.0,
+      "text": " you have to reduce the number of 3 parameters"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1011.0,
+      "end": 1012.0,
+      "text": " what is the reason?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1012.0,
+      "end": 1014.0,
+      "text": " because your list is like this"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1014.0,
+      "end": 1016.0,
+      "text": " you can use your list"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1016.0,
+      "end": 1020.0,
+      "text": " that is x plus y x plus y is the y plus z"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1020.0,
+      "end": 1022.0,
+      "text": " but you will get the value of the value"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1022.0,
+      "end": 1024.0,
+      "text": " for example, let's suppose"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1024.0,
+      "end": 1026.0,
+      "text": " I take the list"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1026.0,
+      "end": 1028.0,
+      "text": " I take the list"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1028.0,
+      "end": 1029.0,
+      "text": " I take the list"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1029.0,
+      "end": 1033.0,
+      "text": " 1 2 3 3 4 5"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1033.0,
+      "end": 1036.0,
+      "text": " now 1 goes to x 2 goes to y"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1036.0,
+      "end": 1038.0,
+      "text": " 3 goes to my z"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1038.0,
+      "end": 1040.0,
+      "text": " now x plus y plus z"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1040.0,
+      "end": 1043.0,
+      "text": " so 6 goes to my z"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1043.0,
+      "end": 1045.0,
+      "text": " this goes to my y"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1045.0,
+      "end": 1047.0,
+      "text": " and this goes to my z"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1047.0,
+      "end": 1049.0,
+      "text": " now x plus y plus z"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1049.0,
+      "end": 1051.0,
+      "text": " now this goes to x"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1051.0,
+      "end": 1052.0,
+      "text": " this goes to y"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1052.0,
+      "end": 1053.0,
+      "text": " now z is my z"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1053.0,
+      "end": 1055.0,
+      "text": " z is my element"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1055.0,
+      "end": 1058.0,
+      "text": " now z is my element"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1058.0,
+      "end": 1060.0,
+      "text": " so how can I get this summation"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1060.0,
+      "end": 1061.0,
+      "text": " it is possible"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1061.0,
+      "end": 1062.0,
+      "text": " it is possible"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1062.0,
+      "end": 1063.0,
+      "text": " it is possible"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1063.0,
+      "end": 1064.0,
+      "text": " it is possible"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1064.0,
+      "end": 1066.0,
+      "text": " so if you can't get it"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1066.0,
+      "end": 1067.0,
+      "text": " then this is not possible"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1067.0,
+      "end": 1069.0,
+      "text": " so we never get it"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1069.0,
+      "end": 1070.0,
+      "text": " so we never get it"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1070.0,
+      "end": 1072.0,
+      "text": " so we never get it"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1072.0,
+      "end": 1074.0,
+      "text": " and y and z is 3 parameters"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1074.0,
+      "end": 1076.0,
+      "text": " but we never get it"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1076.0,
+      "end": 1078.0,
+      "text": " but we get it"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1078.0,
+      "end": 1080.0,
+      "text": " but not with 3 parameters"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1080.0,
+      "end": 1082.0,
+      "text": " if you say that"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1082.0,
+      "end": 1084.0,
+      "text": " if you get it"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1084.0,
+      "end": 1086.0,
+      "text": " but this is not true"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1086.0,
+      "end": 1088.0,
+      "text": " everything is with the same"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1088.0,
+      "end": 1090.0,
+      "text": " if you are not true"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1090.0,
+      "end": 1093.0,
+      "text": " then you are not supposed to do that"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1093.0,
+      "end": 1095.0,
+      "text": " and so this is the reduced function"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1095.0,
+      "end": 1098.0,
+      "text": " it is not going to even allow you"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1098.0,
+      "end": 1100.0,
+      "text": " at any point of a time"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1100.0,
+      "end": 1102.0,
+      "text": " now let's see this"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1102.0,
+      "end": 1104.0,
+      "text": " then let's see"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1104.0,
+      "end": 1106.0,
+      "text": " reduce"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1106.0,
+      "end": 1108.0,
+      "text": " so when you are passing parameter"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1108.0,
+      "end": 1110.0,
+      "text": " then we have to pass the 2 parameters"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1110.0,
+      "end": 1112.0,
+      "text": " which is the function of the function"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1112.0,
+      "end": 1114.0,
+      "text": " then we have to pass the 3 parameters"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1114.0,
+      "end": 1117.0,
+      "text": " not to be very very straight"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1117.0,
+      "end": 1119.0,
+      "text": " now here we have the first element"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1119.0,
+      "end": 1121.0,
+      "text": " here we have the blank list"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1121.0,
+      "end": 1122.0,
+      "text": " okay"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1122.0,
+      "end": 1125.0,
+      "text": " now we have to execute here"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1125.0,
+      "end": 1127.0,
+      "text": " so we have to reduce the empty retrieval"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1127.0,
+      "end": 1129.0,
+      "text": " with the no initial values"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1129.0,
+      "end": 1132.0,
+      "text": " if you have seen the one in the case"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1132.0,
+      "end": 1134.0,
+      "text": " then I have to see"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1134.0,
+      "end": 1136.0,
+      "text": " if the data is equal to 1"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1136.0,
+      "end": 1138.0,
+      "text": " now you will say"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1138.0,
+      "end": 1139.0,
+      "text": " where is the x"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1139.0,
+      "end": 1141.0,
+      "text": " then this is a sub-final case"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1141.0,
+      "end": 1143.0,
+      "text": " and this is the value of the reduce"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1143.0,
+      "end": 1144.0,
+      "text": " okay"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1144.0,
+      "end": 1146.0,
+      "text": " so if you are entering 1 data"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1146.0,
+      "end": 1148.0,
+      "text": " then this is the value of the work"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1148.0,
+      "end": 1150.0,
+      "text": " but the number of arguments"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1150.0,
+      "end": 1152.0,
+      "text": " inside the function is 2"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1152.0,
+      "end": 1154.0,
+      "text": " it should not be that much"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1154.0,
+      "end": 1157.0,
+      "text": " whenever you are writing"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1157.0,
+      "end": 1159.0,
+      "text": " reduce function"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1159.0,
+      "end": 1161.0,
+      "text": " it can never be that much"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1161.0,
+      "end": 1163.0,
+      "text": " okay"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1163.0,
+      "end": 1164.0,
+      "text": " okay let's see"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1164.0,
+      "end": 1166.0,
+      "text": " some more reduce function"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1166.0,
+      "end": 1168.0,
+      "text": " okay"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1168.0,
+      "end": 1170.0,
+      "text": " so I will leave here"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1170.0,
+      "end": 1172.0,
+      "text": " REDUC"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1172.0,
+      "end": 1173.0,
+      "text": " and after that"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1173.0,
+      "end": 1174.0,
+      "text": " in the other"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1174.0,
+      "end": 1175.0,
+      "text": " lambda"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1175.0,
+      "end": 1176.0,
+      "text": " and x"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1176.0,
+      "end": 1177.0,
+      "text": " comma y"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1177.0,
+      "end": 1179.0,
+      "text": " now in this summation"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1179.0,
+      "end": 1181.0,
+      "text": " we have to pass the multiplication"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1181.0,
+      "end": 1183.0,
+      "text": " there is no such thing"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1183.0,
+      "end": 1185.0,
+      "text": " you can also pass the multiplication"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1185.0,
+      "end": 1187.0,
+      "text": " then the multiplication of the entire list"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1187.0,
+      "end": 1189.0,
+      "text": " here it is very simple"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1189.0,
+      "end": 1191.0,
+      "text": " okay"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1191.0,
+      "end": 1193.0,
+      "text": " let's suppose that I have to pass this list"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1194.0,
+      "end": 1195.0,
+      "text": " now this list is"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1195.0,
+      "end": 1197.0,
+      "text": " which is the highest number of the numbers"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1197.0,
+      "end": 1199.0,
+      "text": " which is the maximum number"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1199.0,
+      "end": 1200.0,
+      "text": " okay"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1200.0,
+      "end": 1201.0,
+      "text": " here it is the one"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1201.0,
+      "end": 1203.0,
+      "text": " that is the whole list"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1203.0,
+      "end": 1205.0,
+      "text": " I have to pass the last final"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1205.0,
+      "end": 1206.0,
+      "text": " out comes if"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1206.0,
+      "end": 1207.0,
+      "text": " one and one number"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1207.0,
+      "end": 1208.0,
+      "text": " okay"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1208.0,
+      "end": 1209.0,
+      "text": " which is maximum"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1209.0,
+      "end": 1210.0,
+      "text": " if it is not the one"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1210.0,
+      "end": 1211.0,
+      "text": " then how will we do it"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1211.0,
+      "end": 1213.0,
+      "text": " then obviously this is the reduced case"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1213.0,
+      "end": 1214.0,
+      "text": " right"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1214.0,
+      "end": 1215.0,
+      "text": " then check the number of the numbers"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1215.0,
+      "end": 1217.0,
+      "text": " and the one number of the numbers"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1217.0,
+      "end": 1218.0,
+      "text": " okay"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1218.0,
+      "end": 1219.0,
+      "text": " so here"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1219.0,
+      "end": 1220.0,
+      "text": " here it is the one"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1220.0,
+      "end": 1221.0,
+      "text": " if I have to write it"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1221.0,
+      "end": 1222.0,
+      "text": " okay"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1222.0,
+      "end": 1223.0,
+      "text": " okay"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1223.0,
+      "end": 1224.0,
+      "text": " here it is the lambda function"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1224.0,
+      "end": 1225.0,
+      "text": " you can write it"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1225.0,
+      "end": 1226.0,
+      "text": " you can write it"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1226.0,
+      "end": 1227.0,
+      "text": " external function"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1227.0,
+      "end": 1228.0,
+      "text": " then x comma y"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1228.0,
+      "end": 1230.0,
+      "text": " here it is the output"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1230.0,
+      "end": 1231.0,
+      "text": " which is the output"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1231.0,
+      "end": 1232.0,
+      "text": " this is the x"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1232.0,
+      "end": 1234.0,
+      "text": " if x is greater"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1234.0,
+      "end": 1236.0,
+      "text": " then if x is greater"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1236.0,
+      "end": 1237.0,
+      "text": " then y"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1237.0,
+      "end": 1238.0,
+      "text": " okay"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1238.0,
+      "end": 1240.0,
+      "text": " else it will be your output"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1240.0,
+      "end": 1242.0,
+      "text": " and here"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1242.0,
+      "end": 1243.0,
+      "text": " you have passed the list"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1243.0,
+      "end": 1245.0,
+      "text": " you can execute it"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1245.0,
+      "end": 1247.0,
+      "text": " then this is the maximum"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1247.0,
+      "end": 1248.0,
+      "text": " that is the 5"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1248.0,
+      "end": 1249.0,
+      "text": " now what is the"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1249.0,
+      "end": 1251.0,
+      "text": " what is the internal"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1251.0,
+      "end": 1252.0,
+      "text": " this function"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1252.0,
+      "end": 1253.0,
+      "text": " basically what is the"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1253.0,
+      "end": 1254.0,
+      "text": " okay"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1254.0,
+      "end": 1255.0,
+      "text": " then this was my"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1255.0,
+      "end": 1256.0,
+      "text": " now what is the internal"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1256.0,
+      "end": 1257.0,
+      "text": " what is happening"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1257.0,
+      "end": 1258.0,
+      "text": " nothing"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1258.0,
+      "end": 1259.0,
+      "text": " same thing"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1259.0,
+      "end": 1260.0,
+      "text": " which we have got"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1260.0,
+      "end": 1261.0,
+      "text": " one"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1261.0,
+      "end": 1262.0,
+      "text": " two"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1262.0,
+      "end": 1263.0,
+      "text": " three"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1263.0,
+      "end": 1264.0,
+      "text": " four"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1264.0,
+      "end": 1265.0,
+      "text": " five"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1265.0,
+      "end": 1266.0,
+      "text": " four"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1266.0,
+      "end": 1267.0,
+      "text": " four"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1267.0,
+      "end": 1268.0,
+      "text": " now what will happen"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1268.0,
+      "end": 1269.0,
+      "text": " one will be x"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1269.0,
+      "end": 1270.0,
+      "text": " and two will be"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1270.0,
+      "end": 1271.0,
+      "text": " y"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1271.0,
+      "end": 1272.0,
+      "text": " now this will be check"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1272.0,
+      "end": 1273.0,
+      "text": " x"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1273.0,
+      "end": 1275.0,
+      "text": " if x is greater"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1275.0,
+      "end": 1277.0,
+      "text": " if x is greater"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1277.0,
+      "end": 1278.0,
+      "text": " then y is equal"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1278.0,
+      "end": 1279.0,
+      "text": " okay"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1279.0,
+      "end": 1280.0,
+      "text": " so this will be the outcome"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1280.0,
+      "end": 1281.0,
+      "text": " so y"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1281.0,
+      "end": 1282.0,
+      "text": " then what will happen"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1282.0,
+      "end": 1283.0,
+      "text": " then what is the outcome"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1283.0,
+      "end": 1284.0,
+      "text": " this comparison"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1284.0,
+      "end": 1286.0,
+      "text": " two"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1286.0,
+      "end": 1287.0,
+      "text": " like"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1287.0,
+      "end": 1288.0,
+      "text": " this will be false"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1288.0,
+      "end": 1289.0,
+      "text": " so"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1289.0,
+      "end": 1290.0,
+      "text": " then one"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1290.0,
+      "end": 1291.0,
+      "text": " and two"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1291.0,
+      "end": 1292.0,
+      "text": " also the example"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1292.0,
+      "end": 1294.0,
+      "text": " then this will be"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1294.0,
+      "end": 1295.0,
+      "text": " x"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1295.0,
+      "end": 1296.0,
+      "text": " now this will be my y"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1296.0,
+      "end": 1298.0,
+      "text": " now this will be the comparison"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1298.0,
+      "end": 1299.0,
+      "text": " this is the x"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1299.0,
+      "end": 1301.0,
+      "text": " now x is greater than y"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1301.0,
+      "end": 1302.0,
+      "text": " then y"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1302.0,
+      "end": 1303.0,
+      "text": " then y"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1303.0,
+      "end": 1304.0,
+      "text": " then y"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1304.0,
+      "end": 1305.0,
+      "text": " then y"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1306.0,
+      "end": 1308.0,
+      "text": " then later"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1310.0,
+      "end": 1312.0,
+      "text": " then so"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1312.0,
+      "end": 1314.66,
+      "text": " so then what"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1314.66,
+      "end": 1316.84,
+      "text": " and it will be"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1317.58,
+      "end": 1319.52,
+      "text": " That was the correct"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1319.52,
+      "end": 1322.0,
+      "text": " now this this is the passing"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1322.0,
+      "end": 1324.0,
+      "text": " okay"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1324.0,
+      "end": 1326.0,
+      "text": " again"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1326.0,
+      "end": 1327.8,
+      "text": " so now"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1327.8,
+      "end": 1329.8,
+      "text": " So this is why?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1329.8,
+      "end": 1330.8,
+      "text": " This is your X."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1330.8,
+      "end": 1333.8,
+      "text": " Okay, this is the number of the companies that you have got."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1333.8,
+      "end": 1334.8,
+      "text": " Result is 4."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1334.8,
+      "end": 1338.8,
+      "text": " Now 4 and 5 will be compared to 4 is equal to X5 is equal to Y."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1338.8,
+      "end": 1341.8,
+      "text": " So basically 5 is the 5."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1341.8,
+      "end": 1343.8,
+      "text": " So this is the 5 outcome."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1343.8,
+      "end": 1346.8,
+      "text": " So this is the internal reduce function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1346.8,
+      "end": 1348.8,
+      "text": " 1 by 1, 1 by 1."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1348.8,
+      "end": 1352.8,
+      "text": " And finally we have got 1 as an outcome."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1352.8,
+      "end": 1356.8,
+      "text": " So if you have a description of this,"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1356.8,
+      "end": 1358.8,
+      "text": " this is the details of this function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1358.8,
+      "end": 1360.8,
+      "text": " This is the function of this function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1360.8,
+      "end": 1362.8,
+      "text": " This is the right function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1362.8,
+      "end": 1364.8,
+      "text": " You will understand that this is the right function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1364.8,
+      "end": 1368.8,
+      "text": " So if you have already got reduced,"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1368.8,
+      "end": 1373.8,
+      "text": " then you will understand that the filter function is now function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1373.8,
+      "end": 1374.8,
+      "text": " What will you do?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1374.8,
+      "end": 1376.8,
+      "text": " Okay, and you will get the outcome."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1376.8,
+      "end": 1378.8,
+      "text": " So I understand that I am doing the same."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1378.8,
+      "end": 1379.8,
+      "text": " I am doing the reduced."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1379.8,
+      "end": 1381.8,
+      "text": " Okay, filter."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1381.8,
+      "end": 1383.8,
+      "text": " So the name is equal to filter."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1383.8,
+      "end": 1385.8,
+      "text": " So filter is equal to something."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1385.8,
+      "end": 1389.8,
+      "text": " So let's see how the filter is equal to."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1389.8,
+      "end": 1393.8,
+      "text": " Okay, so here I have got the list."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1393.8,
+      "end": 1397.8,
+      "text": " Now I will tell you that even number of the numbers."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1397.8,
+      "end": 1399.8,
+      "text": " Okay, this is the list."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1399.8,
+      "end": 1402.8,
+      "text": " I have got number of numbers or number of divisions or 5."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1402.8,
+      "end": 1405.8,
+      "text": " I have got number of divisions or 4."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1405.8,
+      "end": 1406.8,
+      "text": " If I have got number of divisions or 4."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1406.8,
+      "end": 1408.8,
+      "text": " If I have got number of divisions or 4."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1408.8,
+      "end": 1411.8,
+      "text": " So obviously we can apply the filter."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1411.8,
+      "end": 1413.8,
+      "text": " Because I have got a filter."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1413.8,
+      "end": 1415.8,
+      "text": " I have to click filter."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1415.8,
+      "end": 1417.8,
+      "text": " So we can also apply a simple function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1417.8,
+      "end": 1421.8,
+      "text": " Otherwise we can use filter function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1421.8,
+      "end": 1423.8,
+      "text": " Which is one liner function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1423.8,
+      "end": 1427.8,
+      "text": " So here you have got the list of the list of the list."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1427.8,
+      "end": 1428.8,
+      "text": " So filter."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1428.8,
+      "end": 1431.8,
+      "text": " You can also use external function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1431.8,
+      "end": 1432.8,
+      "text": " You can select lambda."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1432.8,
+      "end": 1434.8,
+      "text": " Because the filter is defaulted by default."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1434.8,
+      "end": 1435.8,
+      "text": " It is input function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1435.8,
+      "end": 1437.8,
+      "text": " Okay, function and none."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1437.8,
+      "end": 1438.8,
+      "text": " And then it labels."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1438.8,
+      "end": 1441.8,
+      "text": " So this signature is the way to reduce the values."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1441.8,
+      "end": 1443.8,
+      "text": " That this is the first argument that will be function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1443.8,
+      "end": 1445.8,
+      "text": " You can select a function or external."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1445.8,
+      "end": 1446.8,
+      "text": " You can select lambda."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1446.8,
+      "end": 1449.8,
+      "text": " You can also change the number of the arguments."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1449.8,
+      "end": 1453.8,
+      "text": " Okay, so here I think that I have got the list."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1453.8,
+      "end": 1454.8,
+      "text": " Let's choose one."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1454.8,
+      "end": 1456.8,
+      "text": " Here you have got the list of the list."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1456.8,
+      "end": 1457.8,
+      "text": " Which is even number."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1457.8,
+      "end": 1459.8,
+      "text": " Means number divisor by 2."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1459.8,
+      "end": 1460.8,
+      "text": " If you divide the number from 2."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1460.8,
+      "end": 1462.8,
+      "text": " So the remainder is zero."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1462.8,
+      "end": 1464.8,
+      "text": " Okay, so what we will do here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1464.8,
+      "end": 1466.8,
+      "text": " We will do what we will do here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1466.8,
+      "end": 1468.8,
+      "text": " We will click here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1468.8,
+      "end": 1470.8,
+      "text": " So X and its fillings."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1470.8,
+      "end": 1472.8,
+      "text": " X percent dial 2."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1472.8,
+      "end": 1476.8,
+      "text": " Okay, two is equal to zero."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1476.8,
+      "end": 1478.8,
+      "text": " Okay, equal to zero here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1478.8,
+      "end": 1481.8,
+      "text": " And then we will pass it here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1481.8,
+      "end": 1484.8,
+      "text": " Now, the condition of the job is that I have written."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1484.8,
+      "end": 1486.8,
+      "text": " What did you write to it?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1486.8,
+      "end": 1488.8,
+      "text": " This is the outcome."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1488.8,
+      "end": 1489.8,
+      "text": " Right?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1489.8,
+      "end": 1490.8,
+      "text": " So this will be all."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1490.8,
+      "end": 1491.8,
+      "text": " This is true."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1491.8,
+      "end": 1492.8,
+      "text": " No."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1492.8,
+      "end": 1493.8,
+      "text": " This is true."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1493.8,
+      "end": 1494.8,
+      "text": " Yes."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1494.8,
+      "end": 1495.8,
+      "text": " No."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1495.8,
+      "end": 1496.8,
+      "text": " This is true."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1496.8,
+      "end": 1497.8,
+      "text": " Yes."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1497.8,
+      "end": 1499.8,
+      "text": " So here, we will get the true."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1499.8,
+      "end": 1500.8,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1500.8,
+      "end": 1502.8,
+      "text": " Here, we will get the true."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1502.8,
+      "end": 1503.8,
+      "text": " What will we do here?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1503.8,
+      "end": 1505.8,
+      "text": " Here, you will get the outcome."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1505.8,
+      "end": 1506.8,
+      "text": " You will get the results."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1506.8,
+      "end": 1508.8,
+      "text": " Here, we will get the results."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1508.8,
+      "end": 1510.8,
+      "text": " You can not give the outcome."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1510.8,
+      "end": 1512.8,
+      "text": " At any point of time."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1512.8,
+      "end": 1515.8,
+      "text": " Now similarly, let's suppose that if I have written the order number."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1515.8,
+      "end": 1516.8,
+      "text": " So this is the number."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1516.8,
+      "end": 1518.8,
+      "text": " If I have written the order number."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1518.8,
+      "end": 1519.8,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1519.8,
+      "end": 1520.8,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1520.8,
+      "end": 1521.8,
+      "text": " So what we will do here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1521.8,
+      "end": 1523.8,
+      "text": " Not equal to zero."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1523.8,
+      "end": 1524.8,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1524.8,
+      "end": 1525.8,
+      "text": " Remember not equal to zero."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1525.8,
+      "end": 1526.8,
+      "text": " What did I say here?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1526.8,
+      "end": 1529.8,
+      "text": " Here, we have written the order number."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1529.8,
+      "end": 1531.8,
+      "text": " The order number was equal to zero."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1531.8,
+      "end": 1532.8,
+      "text": " I have passed."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1532.8,
+      "end": 1533.8,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1533.8,
+      "end": 1535.8,
+      "text": " Here, we have reached the order number."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1535.8,
+      "end": 1538.8,
+      "text": " Let's suppose that there are some more use."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1538.8,
+      "end": 1540.8,
+      "text": " Let's suppose that there are some less list."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1540.8,
+      "end": 1542.8,
+      "text": " And this is the order number."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1542.8,
+      "end": 1544.8,
+      "text": " I have no negative number."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1544.8,
+      "end": 1545.8,
+      "text": " There is some positive number."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1545.8,
+      "end": 1546.8,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1546.8,
+      "end": 1547.8,
+      "text": " There is some negative number."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1547.8,
+      "end": 1548.8,
+      "text": " There is some positive number."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1548.8,
+      "end": 1550.8,
+      "text": " I have put you on the use."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1550.8,
+      "end": 1554.8,
+      "text": " To use this, we have given you the negative number of negative numbers."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1554.8,
+      "end": 1555.8,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1555.8,
+      "end": 1556.8,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1556.8,
+      "end": 1558.8,
+      "text": " We have given you the negative number."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1558.8,
+      "end": 1559.8,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1559.8,
+      "end": 1561.8,
+      "text": " The negative number for that number is equal to zero."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1561.8,
+      "end": 1562.8,
+      "text": " There is no negative number."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1562.8,
+      "end": 1564.8,
+      "text": " You can keep the order number."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1564.8,
+      "end": 1565.8,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1565.8,
+      "end": 1567.8,
+      "text": " I will put the order number and there are some more filter."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1567.8,
+      "end": 1569.8,
+      "text": " You can put the order number here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1569.8,
+      "end": 1570.8,
+      "text": " We are looking at the lambda function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1570.8,
+      "end": 1572.8,
+      "text": " X means one input."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1572.8,
+      "end": 1573.8,
+      "text": " And for all the input."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1573.8,
+      "end": 1577.8,
+      "text": " We will check that if X is zero."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1577.8,
+      "end": 1579.8,
+      "text": " So if I have to do the order number."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1609.8,
+      "end": 1612.48,
+      "text": " This is all the text available."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1612.48,
+      "end": 1614.28,
+      "text": " Sorry, the string available is my pass."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1614.28,
+      "end": 1616.8799999999999,
+      "text": " PWSKIL is available."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1616.8799999999999,
+      "end": 1618.8,
+      "text": " Okay, after that, I have passed it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1618.8,
+      "end": 1620.08,
+      "text": " KUMR is available."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1620.08,
+      "end": 1622.28,
+      "text": " Okay, after that, I have passed it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1623.04,
+      "end": 1624.08,
+      "text": " Bangalore."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1624.08,
+      "end": 1625.84,
+      "text": " After that, I have passed it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1625.84,
+      "end": 1626.84,
+      "text": " Let's suppose."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1626.84,
+      "end": 1627.84,
+      "text": " Crash."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1628.84,
+      "end": 1631.44,
+      "text": " Okay, this is all the text available."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1631.44,
+      "end": 1634.6399999999999,
+      "text": " Now I want the string length."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1635.36,
+      "end": 1638.6399999999999,
+      "text": " The string length of the string length is from the bottom."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1638.64,
+      "end": 1640.1200000000001,
+      "text": " I have passed it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1640.1200000000001,
+      "end": 1641.1200000000001,
+      "text": " Okay, let's see."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1641.1200000000001,
+      "end": 1643.4,
+      "text": " Okay, the string length is from the bottom."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1643.4,
+      "end": 1644.4,
+      "text": " I have passed it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1644.4,
+      "end": 1645.4,
+      "text": " Okay, let's see."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1645.4,
+      "end": 1646.4,
+      "text": " How will you pass it?"
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1646.4,
+      "end": 1647.4,
+      "text": " Okay, let's see."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1647.4,
+      "end": 1648.4,
+      "text": " Let's see."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1648.4,
+      "end": 1649.4,
+      "text": " So, the filter is here."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1649.4,
+      "end": 1650.4,
+      "text": " I have to filter it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1650.4,
+      "end": 1651.4,
+      "text": " Okay, filter."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1651.4,
+      "end": 1654.4,
+      "text": " And in this condition, the color is also function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1654.4,
+      "end": 1656.64,
+      "text": " Okay, the lambda input is 1."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1656.64,
+      "end": 1658.64,
+      "text": " And then you have to check the length."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1658.64,
+      "end": 1660.64,
+      "text": " Okay, let's check the length."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1660.64,
+      "end": 1662.64,
+      "text": " And then you have to check the length."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1662.64,
+      "end": 1666.64,
+      "text": " And if the length is lesser than 6, then I have to open it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1666.64,
+      "end": 1667.64,
+      "text": " Okay."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1668.16,
+      "end": 1669.1200000000001,
+      "text": " Okay, let's see."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1669.1200000000001,
+      "end": 1670.76,
+      "text": " So, I have to open the Alt C."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1670.76,
+      "end": 1673.96,
+      "text": " See, the length of the length is lesser than 6."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1673.96,
+      "end": 1674.96,
+      "text": " Okay, let's see."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1674.96,
+      "end": 1675.96,
+      "text": " Okay, let's see."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1675.96,
+      "end": 1676.96,
+      "text": " Okay, let's see."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1676.96,
+      "end": 1679.1200000000001,
+      "text": " I have got to get the Alt C."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1679.1200000000001,
+      "end": 1680.6000000000001,
+      "text": " Very simple."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1680.6000000000001,
+      "end": 1684.5600000000002,
+      "text": " So, when you have the collections and you have to check it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1684.5600000000002,
+      "end": 1690.24,
+      "text": " No, I have to filter it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1690.24,
+      "end": 1692.88,
+      "text": " So, you can apply it simply."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1692.88,
+      "end": 1694.68,
+      "text": " So, filter function."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1694.68,
+      "end": 1696.16,
+      "text": " And your work is done."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1696.16,
+      "end": 1698.16,
+      "text": " The entire process will be done."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1698.16,
+      "end": 1702.48,
+      "text": " Okay, so, you can reduce and filter it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1702.48,
+      "end": 1703.8000000000002,
+      "text": " You can practice it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1703.8000000000002,
+      "end": 1705.6000000000001,
+      "text": " You can go to the same place."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1705.6000000000001,
+      "end": 1707.48,
+      "text": " So, you can try it."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1707.48,
+      "end": 1710.24,
+      "text": " Okay, let's meet you in the next class."
+    },
+    {
+      "number": "06",
+      "title": "Map,",
+      "start": 1710.24,
+      "end": 1711.5600000000002,
+      "text": " Till then, take care."
+    }
+  ]
+}

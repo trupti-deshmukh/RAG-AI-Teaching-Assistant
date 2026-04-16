@@ -1,0 +1,789 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - RAG AI Teaching Assistant{% endblock %}
+
+{% block content %}
+<div class="dashboard-container">
+    <div class="dashboard-header">
+        <h1>Welcome, {{ username }}! 👋</h1>
+        <p>Your personal AI Teaching Assistant</p>
+    </div>
+
+    <div class="dashboard-grid">
+        <!-- Chat Section -->
+        <div class="chat-section">
+            <div class="chat-box">
+                <div class="chat-messages" id="chatMessages">
+                    {% if chats %}
+                        {% for chat in chats %}
+                            <div class="message-wrapper">
+                                <div class="message question-msg">
+                                    <div class="msg-header">
+                                        <span class="msg-label">Your Question</span>
+                                        <span class="msg-time">{{ chat['created_at'] }}</span>
+                                    </div>
+                                    <p>{{ chat['question'] }}</p>
+                                </div>
+                                <div class="message answer-msg">
+                                    <div class="msg-header">
+                                        <span class="msg-label">🤖 AI Response</span>
+                                    </div>
+                                    <p>{{ chat['answer'] }}</p>
+                                </div>
+                            </div>
+                            <div class="chat-divider"></div>
+                        {% endfor %}
+                    {% else %}
+                        <div class="empty-chat">
+                            <i class="fas fa-comments"></i>
+                            <p>No messages yet. Start by asking a question!</p>
+                        </div>
+                    {% endif %}
+                </div>
+
+                <form method="POST" action="{{ url_for('ask') }}" class="chat-input-form" id="chatForm">
+                    <div class="input-group">
+                        <textarea 
+                            name="msg" 
+                            id="messageInput" 
+                            class="chat-input" 
+                            placeholder="Ask a question about the course... (e.g., 'What are generator functions?')"
+                            rows="3"
+                            required
+                        ></textarea>
+                        <div class="input-actions">
+                            <button type="submit" class="btn-send" title="Send message (Enter + Ctrl/Cmd)">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Right Sidebar -->
+        <div class="sidebar">
+            <!-- Stats -->
+            <div class="stats-card">
+                <h3>Your Statistics</h3>
+                <div class="stat-item">
+                    <span class="stat-label">Total Questions Asked</span>
+                    <span class="stat-value">{{ chats|length }}</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Questions Today</span>
+                    <span class="stat-value">
+                        {% set today_count = 0 %}
+                        {{ today_count }}
+                    </span>
+                </div>
+            </div>
+
+            <!-- Quick Tips -->
+            <div class="tips-card">
+                <h3><i class="fas fa-lightbulb"></i> Tips for Better Answers</h3>
+                <ul class="tips-list">
+                    <li>Be specific with your questions</li>
+                    <li>Ask about concepts not just homework</li>
+                    <li>Include context from lectures</li>
+                    <li>Ask follow-up questions</li>
+                </ul>
+            </div>
+
+            <!-- Recent Topics -->
+            <div class="topics-card">
+                <h3><i class="fas fa-bookmark"></i> Recent Topics</h3>
+                {% if chats %}
+                    <ul class="topics-list">
+                        {% for chat in chats[:5] %}
+                            <li class="topic-item">
+                                <span class="topic-text">{{ chat['question'][:40] }}...</span>
+                            </li>
+                        {% endfor %}
+                    </ul>
+                {% else %}
+                    <p class="empty-topics">No topics yet. Start asking!</p>
+                {% endif %}
+            </div>
+
+            <!-- Upload Documents -->
+            <div class="upload-card">
+                <h3><i class="fas fa-cloud-upload-alt"></i> Upload Documents</h3>
+                <div class="upload-grid">
+                    <div class="upload-item">
+                        <input type="file" id="uploadPDF" accept=".pdf" style="display: none;">
+                        <label for="uploadPDF" class="upload-label upload-pdf">
+                            <i class="fas fa-file-pdf"></i>
+                            <span>Upload PDF</span>
+                        </label>
+                    </div>
+                    <div class="upload-item">
+                        <input type="file" id="uploadWord" accept=".doc,.docx" style="display: none;">
+                        <label for="uploadWord" class="upload-label upload-word">
+                            <i class="fas fa-file-word"></i>
+                            <span>Upload Word</span>
+                        </label>
+                    </div>
+                    <div class="upload-item">
+                        <input type="file" id="uploadPhoto" accept="image/*" style="display: none;">
+                        <label for="uploadPhoto" class="upload-label upload-photo">
+                            <i class="fas fa-image"></i>
+                            <span>Upload Photo</span>
+                        </label>
+                    </div>
+                    <div class="upload-item">
+                        <input type="file" id="uploadVideo" accept="video/*" style="display: none;">
+                        <label for="uploadVideo" class="upload-label upload-video">
+                            <i class="fas fa-video"></i>
+                            <span>Upload Video</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Uploaded Files List -->
+            <div class="uploaded-files-card">
+                <h3><i class="fas fa-file-check"></i> Uploaded Files</h3>
+                <ul class="uploaded-files-list" id="uploadedFilesList">
+                    <p class="empty-files">No files uploaded yet</p>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.dashboard-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.dashboard-header {
+    text-align: center;
+    margin-bottom: 40px;
+    animation: slideDown 0.5s ease-out;
+}
+
+.dashboard-header h1 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.dashboard-header p {
+    color: #666;
+    font-size: 1.1em;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 350px;
+    gap: 30px;
+}
+
+.chat-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-box {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    height: 600px;
+    overflow: hidden;
+}
+
+.chat-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+    background: linear-gradient(to bottom, #ffffff, #f8f9fa);
+}
+
+.chat-messages::-webkit-scrollbar {
+    width: 8px;
+}
+
+.chat-messages::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.chat-messages::-webkit-scrollbar-thumb {
+    background: #667eea;
+    border-radius: 4px;
+}
+
+.empty-chat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    color: #999;
+}
+
+.empty-chat i {
+    font-size: 4em;
+    margin-bottom: 20px;
+    opacity: 0.5;
+}
+
+.message-wrapper {
+    margin-bottom: 20px;
+    animation: slideUp 0.4s ease-out;
+}
+
+.message {
+    padding: 15px 20px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.question-msg {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    margin-left: 20px;
+}
+
+.answer-msg {
+    background: #f0f0f0;
+    color: #333;
+    margin-right: 20px;
+}
+
+.msg-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 0.85em;
+}
+
+.msg-label {
+    font-weight: 600;
+    opacity: 0.9;
+}
+
+.msg-time {
+    font-size: 0.8em;
+    opacity: 0.7;
+}
+
+.message p {
+    margin: 0;
+    line-height: 1.6;
+    word-wrap: break-word;
+}
+
+.chat-divider {
+    height: 1px;
+    background: #e0e0e0;
+    margin: 15px 0;
+}
+
+.chat-input-form {
+    padding: 20px;
+    border-top: 2px solid #e0e0e0;
+    background: white;
+}
+
+.input-group {
+    display: grid;
+    grid-template-columns: 1fr 50px;
+    gap: 10px;
+    align-items: flex-end;
+}
+
+.chat-input {
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1em;
+    resize: vertical;
+    min-height: 50px;
+    max-height: 100px;
+    transition: border-color 0.3s;
+}
+
+.chat-input:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.input-actions {
+    display: flex;
+    gap: 5px;
+}
+
+.btn-send {
+    width: 45px;
+    height: 45px;
+    border: none;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-send:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.btn-send:active {
+    transform: scale(0.98);
+}
+
+/* Sidebar */
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.stats-card,
+.tips-card,
+.topics-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.stats-card h3,
+.tips-card h3,
+.topics-card h3 {
+    margin: 0 0 15px 0;
+    color: #333;
+    font-size: 1.2em;
+}
+
+.stat-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.stat-item:last-child {
+    border-bottom: none;
+}
+
+.stat-label {
+    color: #666;
+    font-size: 0.95em;
+}
+
+.stat-value {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: #667eea;
+}
+
+.tips-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tips-list li {
+    padding: 10px 0;
+    padding-left: 25px;
+    position: relative;
+    color: #666;
+    font-size: 0.95em;
+}
+
+.tips-list li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #667eea;
+    font-weight: bold;
+}
+
+.topics-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.topic-item {
+    padding: 10px;
+    margin-bottom: 8px;
+    background: #f8f9fa;
+    border-radius: 6px;
+    border-left: 3px solid #667eea;
+}
+
+.topic-text {
+    color: #333;
+    font-size: 0.9em;
+}
+
+.empty-topics {
+    color: #999;
+    font-size: 0.9em;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* Upload Section */
+.upload-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.upload-card h3 {
+    margin: 0 0 15px 0;
+    color: white;
+    font-size: 1.2em;
+}
+
+.upload-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.upload-item {
+    position: relative;
+}
+
+.upload-label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    border: 2px solid transparent;
+    color: #333;
+}
+
+.upload-label:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.upload-label i {
+    font-size: 2em;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.upload-label span {
+    font-size: 0.85em;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.2;
+}
+
+.upload-pdf i {
+    color: #f44336;
+}
+
+.upload-pdf:hover {
+    border-color: #f44336;
+}
+
+.upload-word i {
+    color: #2196f3;
+}
+
+.upload-word:hover {
+    border-color: #2196f3;
+}
+
+.upload-photo i {
+    color: #ff9800;
+}
+
+.upload-photo:hover {
+    border-color: #ff9800;
+}
+
+.upload-video i {
+    color: #9c27b0;
+}
+
+.upload-video:hover {
+    border-color: #9c27b0;
+}
+
+/* Uploaded Files Section */
+.uploaded-files-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.uploaded-files-card h3 {
+    margin: 0 0 15px 0;
+    color: #333;
+    font-size: 1.2em;
+}
+
+.uploaded-files-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.file-item {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 8px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #667eea;
+    transition: all 0.3s ease;
+}
+
+.file-item:hover {
+    background: #f0f0f0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.file-item-icon {
+    font-size: 1.5em;
+    margin-right: 12px;
+    width: 30px;
+    text-align: center;
+}
+
+.file-item-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.file-item-name {
+    color: #333;
+    font-weight: 600;
+    font-size: 0.95em;
+    word-break: break-all;
+}
+
+.file-item-size {
+    color: #999;
+    font-size: 0.8em;
+    margin-top: 2px;
+}
+
+.file-item-remove {
+    background: #ff6b6b;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 0.8em;
+    transition: background 0.3s;
+    margin-left: 10px;
+}
+
+.file-item-remove:hover {
+    background: #ff5252;
+}
+
+.empty-files {
+    color: #999;
+    font-size: 0.9em;
+    text-align: center;
+    padding: 20px 0;
+    margin: 0;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 1024px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .chat-box {
+        height: 500px;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-header h1 {
+        font-size: 1.8em;
+    }
+
+    .input-group {
+        grid-template-columns: 1fr;
+    }
+
+    .btn-send {
+        width: 100%;
+    }
+}
+</style>
+
+<script>
+document.getElementById('chatForm').addEventListener('submit', function(e) {
+    const msg = document.getElementById('messageInput').value.trim();
+    if (!msg) {
+        e.preventDefault();
+        alert('Please type a question');
+    }
+});
+
+document.getElementById('messageInput').addEventListener('keypress', function(e) {
+    if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) {
+        document.getElementById('chatForm').submit();
+    }
+});
+
+// Auto-scroll to bottom on load
+window.addEventListener('load', function() {
+    const chatMessages = document.getElementById('chatMessages');
+    chatMessages.scrollTop = chatMessages.scrollHeight;
+    
+    // Load and display uploaded files
+    displayUploadedFiles();
+});
+
+// Get file icon based on file type
+function getFileIcon(fileName) {
+    const ext = fileName.split('.').pop().toLowerCase();
+    const iconMap = {
+        'pdf': '<i class="fas fa-file-pdf" style="color: #f44336;"></i>',
+        'doc': '<i class="fas fa-file-word" style="color: #2196f3;"></i>',
+        'docx': '<i class="fas fa-file-word" style="color: #2196f3;"></i>',
+        'jpg': '<i class="fas fa-image" style="color: #ff9800;"></i>',
+        'jpeg': '<i class="fas fa-image" style="color: #ff9800;"></i>',
+        'png': '<i class="fas fa-image" style="color: #ff9800;"></i>',
+        'gif': '<i class="fas fa-image" style="color: #ff9800;"></i>',
+        'mp4': '<i class="fas fa-video" style="color: #9c27b0;"></i>',
+        'avi': '<i class="fas fa-video" style="color: #9c27b0;"></i>',
+        'mov': '<i class="fas fa-video" style="color: #9c27b0;"></i>',
+        'mkv': '<i class="fas fa-video" style="color: #9c27b0;"></i>',
+    };
+    return iconMap[ext] || '<i class="fas fa-file" style="color: #667eea;"></i>';
+}
+
+// Display uploaded files
+function displayUploadedFiles() {
+    const uploadedFiles = JSON.parse(localStorage.getItem('uploadedFiles')) || [];
+    const filesList = document.getElementById('uploadedFilesList');
+    
+    if (uploadedFiles.length === 0) {
+        filesList.innerHTML = '<p class="empty-files">No files uploaded yet</p>';
+        return;
+    }
+    
+    filesList.innerHTML = uploadedFiles.map((file, index) => `
+        <li class="file-item">
+            <div class="file-item-icon">${getFileIcon(file.name)}</div>
+            <div class="file-item-info">
+                <span class="file-item-name">${file.name}</span>
+                <span class="file-item-size">${formatFileSize(file.size)} • ${new Date(file.uploadDate).toLocaleDateString()}</span>
+            </div>
+            <button class="file-item-remove" onclick="removeFile(${index})" title="Remove file">
+                <i class="fas fa-trash"></i>
+            </button>
+        </li>
+    `).join('');
+}
+
+// Format file size
+function formatFileSize(bytes) {
+    if (bytes === 0) return '0 Bytes';
+    const k = 1024;
+    const sizes = ['Bytes', 'KB', 'MB', 'GB'];
+    const i = Math.floor(Math.log(bytes) / Math.log(k));
+    return Math.round(bytes / Math.pow(k, i) * 100) / 100 + ' ' + sizes[i];
+}
+
+// Remove file
+function removeFile(index) {
+    const uploadedFiles = JSON.parse(localStorage.getItem('uploadedFiles')) || [];
+    uploadedFiles.splice(index, 1);
+    localStorage.setItem('uploadedFiles', JSON.stringify(uploadedFiles));
+    displayUploadedFiles();
+}
+
+// File upload handlers
+const uploadInputs = {
+    PDF: document.getElementById('uploadPDF'),
+    Word: document.getElementById('uploadWord'),
+    Photo: document.getElementById('uploadPhoto'),
+    Video: document.getElementById('uploadVideo')
+};
+
+Object.keys(uploadInputs).forEach(fileType => {
+    const input = uploadInputs[fileType];
+    if (input) {
+        input.addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (file) {
+                // Store file info in localStorage
+                const uploadedFiles = JSON.parse(localStorage.getItem('uploadedFiles')) || [];
+                uploadedFiles.push({
+                    name: file.name,
+                    size: file.size,
+                    type: file.type,
+                    uploadDate: new Date().toISOString()
+                });
+                localStorage.setItem('uploadedFiles', JSON.stringify(uploadedFiles));
+                
+                // Display uploaded files
+                displayUploadedFiles();
+                
+                console.log(`${fileType} file uploaded:`, file.name);
+                alert(`✓ ${fileType} file uploaded: ${file.name}`);
+                
+                // Reset file input
+                input.value = '';
+            }
+        });
+    }
+});
+
+</script>
+{% endblock %}

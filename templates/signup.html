@@ -1,0 +1,116 @@
+{% extends "base.html" %}
+
+{% block title %}Sign Up - Smart Learn Hub{% endblock %}
+
+{% block content %}
+<div class="auth-container">
+    <div class="auth-card">
+        <div class="auth-header">
+            <div class="brand-badge"><i class="fas fa-award"></i></div>
+            <h1>Create Your Smart Learning Account</h1>
+            <p>Join Smart Learn Hub for smarter study, instant answers, and course AI support.</p>
+        </div>
+
+        <form method="POST" class="auth-form" id="signupForm">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <div class="input-wrapper">
+                    <i class="fas fa-user"></i>
+                    <input 
+                        type="text" 
+                        id="name" 
+                        name="name" 
+                        placeholder="Your full name" 
+                        required
+                        minlength="2"
+                    >
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <div class="input-wrapper">
+                    <i class="fas fa-envelope"></i>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        placeholder="your@email.com" 
+                        required
+                        autocomplete="email"
+                    >
+                </div>
+                <small class="form-help">We'll never share your email.</small>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <div class="input-wrapper">
+                    <i class="fas fa-lock"></i>
+                    <input 
+                        type="password" 
+                        id="password" 
+                        name="password" 
+                        placeholder="Create a strong password" 
+                        required
+                        minlength="6"
+                        autocomplete="new-password"
+                    >
+                    <button type="button" class="toggle-password" onclick="togglePassword('password', event)">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+                <small class="form-help">At least 6 characters recommended.</small>
+            </div>
+
+            <div class="form-group">
+                <label class="checkbox">
+                    <input type="checkbox" name="agree" required>
+                    <span>I agree to the Terms of Service and Privacy Policy</span>
+                </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">
+                <i class="fas fa-user-plus"></i> Create Account
+            </button>
+        </form>
+
+        <div class="auth-footer">
+            <p>Already have an account? 
+                <a href="{{ url_for('login') }}">Sign in here</a>
+            </p>
+        </div>
+    </div>
+</div>
+
+<script>
+function togglePassword(fieldId, event) {
+    const field = document.getElementById(fieldId);
+    const btn = event.currentTarget || event.target.closest('button');
+    if (field.type === 'password') {
+        field.type = 'text';
+        btn.innerHTML = '<i class="fas fa-eye-slash"></i>';
+    } else {
+        field.type = 'password';
+        btn.innerHTML = '<i class="fas fa-eye"></i>';
+    }
+}
+
+document.getElementById('signupForm').addEventListener('submit', function(e) {
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const password = document.getElementById('password').value;
+    
+    if (!name || !email || !password) {
+        e.preventDefault();
+        alert('Please fill in all fields');
+        return;
+    }
+
+    const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)/;
+    if (!passwordRegex.test(password)) {
+        console.log('Consider using uppercase, lowercase, and numbers for stronger password');
+    }
+});
+</script>
+{% endblock %}

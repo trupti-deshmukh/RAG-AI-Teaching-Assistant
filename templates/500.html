@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block title %}500 - Server Error{% endblock %}
+
+{% block content %}
+<div class="error-container">
+    <div class="error-content">
+        <h1 class="error-code">500</h1>
+        <h2>Server Error</h2>
+        <p>Something went wrong on our end. Please try again later.</p>
+        <a href="{{ url_for('home') }}" class="btn btn-primary btn-lg">
+            <i class="fas fa-home"></i> Go to Home
+        </a>
+    </div>
+</div>
+
+<style>
+.error-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 200px);
+}
+
+.error-content {
+    text-align: center;
+}
+
+.error-code {
+    font-size: 6em;
+    font-weight: 700;
+    color: #f44336;
+    margin-bottom: 20px;
+}
+
+.error-content h2 {
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.error-content p {
+    color: #666;
+    margin-bottom: 30px;
+}
+</style>
+{% endblock %}
